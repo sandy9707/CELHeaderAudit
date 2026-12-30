@@ -3,8 +3,9 @@
 Code and FAIR-indexed data release accompanying the manuscript:
 
 > **Header Fingerprinting for Auditing Microarray Reuse and Validation Leakage in Neoadjuvant Breast Cancer Cohorts**  
-> Tai Huang, Kai Hou, Ge-Liang Liu, Qing Feng, Yang Wang\*, Peifeng He\*  
-> *School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China*  
+> Tai Huang<sup>1,2</sup>, Kai Hou<sup>1,2</sup>, Ge-Liang Liu<sup>1,2</sup>, Qing Feng<sup>1,2</sup>, Yang Wang<sup>1,2,\*</sup>, Peifeng He<sup>1,2,\*</sup>  
+> <sup>1</sup> School of Management, Shanxi Medical University, Taiyuan, China  
+> <sup>2</sup> Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China  
 > *\*Co-corresponding authors: Yang Wang (`wy15200099003@163.com`), Peifeng He (`hepeifeng2006@126.com`)*
 
 ## Overview
