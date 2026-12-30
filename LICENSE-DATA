@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+All curated public cohort catalogs, sample-level provenance tables, Affymetrix
+hardware-fingerprint cluster graphs, clinical reconciliation rule tables, and
+benchmark summary files under `data/` are licensed under the Creative Commons
+Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/).
+
+Original GEO expression matrices and raw CEL archives remain governed by their
+respective NCBI Gene Expression Omnibus depositors and source publications.

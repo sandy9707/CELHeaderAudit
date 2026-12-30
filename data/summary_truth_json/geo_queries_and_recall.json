@@ -1,0 +1,210 @@
+{
+  "geo_eutils_queries": {
+    "date_cutoff": "1900/01/01 to 2026/10/25 [PDAT]",
+    "q0_orig_fixed_catalog": {
+      "execution_date": "2026-10-25",
+      "retrieved_count": 281,
+      "querytranslation": "(\"breast cancer\"[All Fields] OR \"breast neoplasms\"[MeSH Terms] OR TNBC[All Fields]) AND ((\"neoadjuvant therapy\"[MeSH Terms] OR neoadjuvant[All Fields]) OR preoperative[All Fields]) AND \"Homo sapiens\"[Organism] AND gse[ETYP] AND (\"1900/01/01\"[PDAT] : \"2026/10/25\"[PDAT])",
+      "benchmark_hits": {
+        "GSE6861": false,
+        "GSE22358": false,
+        "GSE28844": false,
+        "GSE23428": false
+      },
+      "query_string": "(\"breast cancer\"[All Fields] OR \"breast neoplasms\"[MeSH Terms] OR TNBC[All Fields]) AND ((\"neoadjuvant therapy\"[MeSH Terms] OR neoadjuvant[All Fields]) OR preoperative[All Fields]) AND \"Homo sapiens\"[Organism] AND gse[ETYP] AND (\"1900/01/01\"[PDAT] : \"2026/10/25\"[PDAT])"
+    },
+    "q1_breast_terms_sensitivity": {
+      "execution_date": "2026-12-04",
+      "retrieved_count": 279,
+      "querytranslation": "(\"breast cancer\"[All Fields] OR \"breast neoplasms\"[All Fields] OR \"breast carcinoma\"[All Fields] OR \"breast tumor\"[All Fields] OR TNBC[All Fields]) AND ((\"neoadjuvant therapy\"[MeSH Terms] OR neoadjuvant[All Fields]) OR preoperative[All Fields]) AND \"Homo sapiens\"[Organism] AND gse[ETYP] AND (\"1900/01/01\"[PDAT] : \"2026/10/25\"[PDAT])",
+      "benchmark_hits": {
+        "GSE6861": false,
+        "GSE22358": false,
+        "GSE28844": false,
+        "GSE23428": false
+      },
+      "query_string": "(\"breast cancer\"[All Fields] OR \"breast neoplasms\"[All Fields] OR \"breast carcinoma\"[All Fields] OR \"breast tumor\"[All Fields] OR TNBC[All Fields]) AND ((\"neoadjuvant therapy\"[MeSH Terms] OR neoadjuvant[All Fields]) OR preoperative[All Fields]) AND \"Homo sapiens\"[Organism] AND gse[ETYP] AND (\"1900/01/01\"[PDAT] : \"2026/10/25\"[PDAT])"
+    },
+    "q2_expanded_neoadjuvant_sensitivity": {
+      "execution_date": "2026-12-04",
+      "retrieved_count": 297,
+      "querytranslation": "(\"breast cancer\"[All Fields] OR \"breast neoplasms\"[All Fields] OR \"breast carcinoma\"[All Fields] OR \"breast tumor\"[All Fields] OR TNBC[All Fields]) AND ((\"neoadjuvant therapy\"[MeSH Terms] OR neoadjuvant[All Fields]) OR preoperative[All Fields] OR \"primary systemic\"[All Fields] OR \"induction chemotherapy\"[All Fields] OR \"window-of-opportunity\"[All Fields] OR \"pathological complete response\"[All Fields] OR \"pathologic complete response\"[All Fields]) AND \"Homo sapiens\"[Organism] AND gse[ETYP] AND (\"1900/01/01\"[PDAT] : \"2026/10/25\"[PDAT])",
+      "benchmark_hits": {
+        "GSE6861": true,
+        "GSE22358": false,
+        "GSE28844": false,
+        "GSE23428": false
+      },
+      "query_string": "(\"breast cancer\"[All Fields] OR \"breast neoplasms\"[All Fields] OR \"breast carcinoma\"[All Fields] OR \"breast tumor\"[All Fields] OR TNBC[All Fields]) AND ((\"neoadjuvant therapy\"[MeSH Terms] OR neoadjuvant[All Fields]) OR preoperative[All Fields] OR \"primary systemic\"[All Fields] OR \"induction chemotherapy\"[All Fields] OR \"window-of-opportunity\"[All Fields] OR \"pathological complete response\"[All Fields] OR \"pathologic complete response\"[All Fields]) AND \"Homo sapiens\"[Organism] AND gse[ETYP] AND (\"1900/01/01\"[PDAT] : \"2026/10/25\"[PDAT])"
+    },
+    "q0_vs_q1_q2_syntax_vs_drift_verification": "Controlled live NCBI E-utilities re-run on 2026-12-07 verified that verbatim q0 (\"breast cancer\"[All Fields] OR \"breast neoplasms\"[MeSH Terms] OR TNBC[All Fields]) reproduces 281/281 Series identically 43 days after 2026-10-25 (0% live index drift), while q1 (replacing [MeSH Terms] with literal \"breast neoplasms\"[All Fields]) reproduces 279/279. Per-accession checks confirm GSE123845 and GSE292487 match strictly via [MeSH Terms] tree/PMID expansion (q0: match; q1: 0 hits), proving the 281->279 drop is 100% attributable to the [MeSH Terms]->[All Fields] syntax change rather than temporal index drift.",
+    "q2_minus_q0_complete_18_series_audit": {
+      "total_additional_series_in_q2_minus_q0": 18,
+      "series_in_q0_not_in_q2": [
+        "GSE123845",
+        "GSE292487"
+      ],
+      "net_new_study_families_with_matrix_surgical_pathology": 2,
+      "classification_breakdown": {
+        "net_new_neoadjuvant_with_matrix_pathology_2": [
+          {
+            "accession": "GSE140494",
+            "n": 91,
+            "status": "excluded_from_primary_q0_snapshot_logged_for_v2_snowball",
+            "reason_missed_q0": "Depositor misspelled 'neoadjuvant' as 'neodjuvant' in GEO title; Phase II docetaxel+FEC with per-sample 'pathological response: pCR/pPR/pNC' in matrix"
+          },
+          {
+            "accession": "GSE4056",
+            "n": 190,
+            "status": "excluded_from_primary_q0_snapshot_logged_for_v2_snowball",
+            "reason_missed_q0": "Uses 'primary systemic chemotherapy' (gemcitabine+epirubicin+docetaxel, 100 patients dye-swap) with per-sample 'Therapy_Status_Pathological' in matrix"
+          }
+        ],
+        "same_trial_family_already_represented_in_q0_2": [
+          {
+            "accession": "GSE6861",
+            "n": 161,
+            "status": "excluded_from_primary_q0_snapshot_logged_for_v2_snowball",
+            "note": "EORTC 10994 / BIG 00-01 (belongs to existing STUDY_EORTC_10994, so 0 net new trial families): 100 arrays are hardware-identical to GSE4779 (n=102, FEC arm) + 2 distinct-chip same-patient technical replicates (HB87bis [HB87R] / HB101bis [HB101R] matching HB87/HB101) = 102/102 GSE4779 FEC patients, PLUS 59 additional non-overlapping EORTC 10994 patients (HB103-HB161, TET arm; 29 pCR / 32 npCR among the 61 non-hw-matched GSMs). Logged for v2 snowball to ingest those 59 additional patients."
+          },
+          {
+            "accession": "GSE150576",
+            "n": 288,
+            "note": "I-SPY2 MK2206 SuperSeries whose both SubSeries (GSE149322 n=150 + GSE150575 n=138) are already in q0=281 and supported (0 net new patients)"
+          }
+        ],
+        "non_qualifying_14": {
+          "cell_line_or_xenograft_3": [
+            "GSE188893",
+            "GSE188897",
+            "GSE344585"
+          ],
+          "metastatic_or_brain_met_2": [
+            "GSE157284",
+            "GSE38057"
+          ],
+          "window_of_opportunity_pharmacodynamic_or_chip_no_pcr_5": [
+            "GSE150458",
+            "GSE150509",
+            "GSE296953",
+            "GSE63427",
+            "GSE83530"
+          ],
+          "endocrine_prognostic_or_non_neoadj_4": [
+            "GSE139688",
+            "GSE143222",
+            "GSE263089",
+            "GSE268001"
+          ]
+        }
+      },
+      "primary_scope_and_snowball_policy": "Primary database scope is strictly defined as a reproducible fixed-snapshot (q0=281, executed 2026-10-25 and verified 281/281 reproducible on 2026-12-07) evidence-stratified audit catalog—not an exhaustive field-wide catalog. All five confirmed out-of-snapshot cohorts containing non-overlapping neoadjuvant patients (GSE140494 [91], GSE4056 [190], GSE22358, GSE28844, plus GSE6861's 59 non-overlapping EORTC 10994 TET-arm patients) have fixed status='excluded_from_primary_q0_snapshot_logged_for_v2_snowball' (tagged ingestion_source='snowball_external' if ingested in v2) so primary snapshot recall (78.3% GSE205568; 66.7% raw / 76.9% true-NAT curatedBreastData) remains strictly transparent and uncontaminated."
+    },
+    "q2_expands_q1_syntax_note": "q2 expands q1's [All Fields] breast-term syntax (not q0's [MeSH Terms] syntax), which is why GSE123845 and GSE292487 (matched strictly via 'breast neoplasms'[MeSH Terms] PMID expansion) appear in q0 (281) but not in q1 (279) or q2 (297)."
+  },
+  "external_benchmark_recall_decomposition": {
+    "GSE205568_neoadjuvant_23_series": {
+      "benchmark_total": 23,
+      "retrieved_in_fixed_281_q0": 20,
+      "retrieval_recall_q0_pct": 87.0,
+      "supported_v6": 13,
+      "supported_catalog_all_81": 18,
+      "supported_tier1_matrix_verified_71": 18,
+      "tier2_cohort_only_in_benchmark": [],
+      "in_catalog_supported_recall_all81_pct": 90.0,
+      "in_catalog_tier1_matrix_verified_recall_pct": 90.0,
+      "overall_supported_recall_all81_pct": 78.3,
+      "overall_tier1_matrix_verified_recall_pct": 78.3,
+      "not_retrieved_in_q0_3_series": {
+        "GSE6861": {
+          "geo_title": "Prediction of breast cancer pathological complete response to anthracycline/taxane chemotherapy.",
+          "pubmed_ids": [
+            "18024211",
+            "25601208"
+          ],
+          "why_missed_by_q0": "Omits 'neoadjuvant'/'preoperative'; recovered by q2 (n=297); belongs to existing STUDY_EORTC_10994 (100 hw-identical + 2 distinct-chip replicates of GSE4779 [102 FEC] + 59 additional non-overlapping TET-arm patients logged for v2 snowball).",
+          "recovered_by_q2": true
+        },
+        "GSE22358": {
+          "geo_title": "Clinical and Pathologic Response of the Primary Tumor in Women Receiving Neoadjuvant Docetaxel-Capecitabine (+/- Trastuzumab) Chemotherapy",
+          "pubmed_ids": [
+            "21373875"
+          ],
+          "why_missed_by_q0": "Omits all breast-organ terms ('Primary Tumor in Women'); missed by q0/q1/q2.",
+          "recovered_by_q2": false
+        },
+        "GSE28844": {
+          "geo_title": "Differentially expressed genes after treatment with chemotherapy in breast cancer and their correlation with pathologic response",
+          "pubmed_ids": [
+            "23326553"
+          ],
+          "why_missed_by_q0": "SuperSeries omits 'neoadjuvant'/'preoperative'/'pCR' from Title and Summary; missed by q0/q1/q2.",
+          "recovered_by_q2": false
+        }
+      },
+      "in_281_but_retained_unknown_2_series": {
+        "GSE143846": {
+          "criteria_A_B_C": "A=supported, B=unknown, C=supported",
+          "reason": "GEO Series Matrix lacks explicit per-sample biopsy timing linkage."
+        },
+        "GSE66999": {
+          "criteria_A_B_C": "A=supported, B=supported, C=unknown",
+          "reason": "NCIC CTG MA.22 Series Matrix lacks per-sample pathologic outcome values."
+        }
+      }
+    },
+    "curatedBreastData_neoadjuvant_mixed_15_series": {
+      "benchmark_total": 15,
+      "retrieved_in_fixed_281_q0": 13,
+      "retrieval_recall_q0_pct": 86.7,
+      "supported_v6": 7,
+      "supported_catalog_all_81": 10,
+      "supported_tier1_matrix_verified_71": 10,
+      "tier2_cohort_only_in_benchmark": [],
+      "in_catalog_supported_recall_raw13_pct": 76.9,
+      "overall_supported_recall_raw15_pct": 66.7,
+      "overall_tier1_matrix_verified_recall_raw15_pct": 66.7,
+      "true_neoadjuvant_adjusted_denominator_13": {
+        "true_neoadj_total": 13,
+        "true_neoadj_in_catalog_12": 12,
+        "supported_all81_in_catalog_true_nat_pct": 83.3,
+        "supported_tier1_in_catalog_true_nat_pct": 83.3,
+        "supported_all81_overall_true_nat_pct": 76.9,
+        "supported_tier1_overall_true_nat_pct": 76.9,
+        "gse16391_classification_note": "GSE16391 (BIG 1-98 adjuvant endocrine trial) was retained in frozen Dec 4 Release v1.0A table as path='unknown' to preserve strict immutability against the 51-file manifest, while flagged explicitly here as non_neoadjuvant_adjuvant_reclassified so raw (13/15) and true-NAT-adjusted (12/13) denominators are both transparent.",
+        "non_neoadjuvant_misclassifications_in_curatedBreastData": [
+          "GSE23428 (TBCRC 001 Stage IV metastatic TNBC cetuximab +/- carboplatin trial; fresh-frozen metastatic-site biopsies; true negative for neoadjuvant query)",
+          "GSE16391 (BIG 1-98 adjuvant endocrine therapy relapse trial; non-neoadjuvant)"
+        ]
+      },
+      "not_retrieved_in_q0_2_series": {
+        "GSE22358": {
+          "why_missed_by_q0": "Omits all breast-organ terms ('Primary Tumor in Women').",
+          "is_true_neoadjuvant": true
+        },
+        "GSE23428": {
+          "geo_title": "TBCRC 001: Randomized Phase II Study of Cetuximab in Combination with Carboplatin in Stage IV Triple Negative Breast Cancer",
+          "pubmed_ids": [
+            "22665533"
+          ],
+          "why_missed_by_q0": "Stage IV metastatic TNBC trial (not neoadjuvant); true negative.",
+          "is_true_neoadjuvant": false
+        }
+      },
+      "in_281_but_retained_unknown_3_series": {
+        "GSE16391": {
+          "criteria_A_B_C": "A=unknown, B=unknown, C=unknown",
+          "reason": "BIG 1-98 adjuvant endocrine relapse study (flagged non-neoadjuvant)."
+        },
+        "GSE20181": {
+          "criteria_A_B_C": "A=supported, B=supported, C=unknown",
+          "reason": "Neoadjuvant letrozole clinical/ultrasound volume response lacking surgical pCR/RCB endpoint in GEO matrix."
+        },
+        "GSE33658": {
+          "criteria_A_B_C": "A=supported, B=supported, C=unknown",
+          "reason": "Phase II neoadjuvant endocrine/gefitinib trial lacking per-sample surgical pathologic endpoint in GEO matrix."
+        }
+      }
+    }
+  }
+}

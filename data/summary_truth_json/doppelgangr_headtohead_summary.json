@@ -1,0 +1,561 @@
+{
+  "benchmark_id": "doppelgangr_headtohead_v1",
+  "package": "Bioconductor doppelgangR 1.26.0 (R 4.2.3, sva ComBat + skew-t outlierFinder)",
+  "dataset": "GSE205568 geo_expr_Noncorrected.tsv (9,184 genes x 3,736 GSMs across 28 cohorts; 378 cross-cohort pairs; 6,584,829 cross-cohort sample pairs; 605 hardware-matched Affymetrix cross-series pairs across 10 links)",
+  "bandwidth_comparison": {
+    "gse205568_non_corrected_tar_gz_bytes": 77959060,
+    "gse205568_non_corrected_tar_gz_mib": 74.35,
+    "gse205568_non_corrected_tsv_bytes": 207322879,
+    "gse205568_non_corrected_tsv_mib": 197.72,
+    "header_8kb_gse20271_gse25066_686_bytes": 5619712,
+    "header_8kb_gse20271_gse25066_686_mib": 5.36,
+    "header_8kb_all_5718_breast_bytes": 46841856,
+    "header_8kb_all_5718_breast_mib": 44.67,
+    "colorectal_467_8kb_vs_full_cel": "3.65 MiB vs 3.87 GiB (99.91% saved)"
+  },
+  "mechanistic_per_gene_correlation": {
+    "cross_alg_77_dchip_vs_mas5": {
+      "q10": -0.015,
+      "q25": 0.224,
+      "median": 0.51,
+      "q75": 0.737,
+      "q90": 0.853,
+      "pct_lt_0_3": 31.3,
+      "pct_ge_0_7": 29.7
+    },
+    "same_alg_187_mas5_vs_mas5": {
+      "q10": 0.908,
+      "q25": 0.951,
+      "median": 0.968,
+      "q75": 0.981,
+      "q90": 0.988,
+      "pct_ge_0_9": 90.6
+    }
+  },
+  "exp1_flagship_gse20271_vs_gse25066_77pairs": {
+    "header_8kb": {
+      "tp": 77,
+      "fp": 0,
+      "recall_pct": 100.0,
+      "affyio_verified": "9/77 (0 discordant)",
+      "bytes": 5619712
+    },
+    "doppelgangR_ComBat_bonf05": {
+      "tp": 6,
+      "fp": 0,
+      "recall_pct": 7.8,
+      "r_cut": 0.9178,
+      "r77_range": [
+        0.7227,
+        0.9285
+      ],
+      "r77_median": 0.889,
+      "bg_max": 0.8937,
+      "pair_cpu_sec": 19.67,
+      "full_call_sec": 78.25
+    },
+    "doppelgangR_ComBat_bonf005": {
+      "tp": 0,
+      "fp": 0,
+      "recall_pct": 0.0,
+      "r_cut": 0.9316,
+      "full_call_sec": 78.82
+    },
+    "doppelgangR_noComBat_bonf05": {
+      "tp": 1,
+      "fp": 0,
+      "recall_pct": 1.3,
+      "r_cut": 0.7298,
+      "r77_range": [
+        0.4301,
+        0.75
+      ],
+      "r77_median": 0.6398,
+      "full_call_sec": 76.29
+    },
+    "doppelgangR_noComBat_bonf005": {
+      "tp": 0,
+      "fp": 0,
+      "recall_pct": 0.0,
+      "r_cut": 0.7556
+    },
+    "gene_zscore_OF_bonf05": {
+      "tp": 19,
+      "fp": 1,
+      "recall_pct": 24.7,
+      "r_cut": 0.5354,
+      "r77_range": [
+        0.3141,
+        0.6116
+      ],
+      "r77_median": 0.4601,
+      "bg_max": 0.5364,
+      "pair_cpu_sec": 23.53,
+      "non_hw_1_detail": "GSM508069 (GSE20271, FL417-PERU49, scanned 11/17/06) <-> GSM615798 (GSE25066, FL390-PERU49, scanned 09/22/06): distinct physical chip biological/technical replicate from the same patient PERU49 scanned 56 days apart (r=0.5364), NOT an unrelated patient FP."
+    },
+    "gene_zscore_OF_bonf005": {
+      "tp": 1,
+      "fp": 0,
+      "recall_pct": 1.3,
+      "r_cut": 0.6108
+    },
+    "quantile_corrected_doppelgangR_ComBat_bonf05": {
+      "tp": 17,
+      "fp": 0,
+      "recall_pct": 22.1,
+      "r_cut": 0.5953,
+      "bonf005_tp": 0
+    },
+    "quantile_corrected_gene_zscore_OF_bonf05": {
+      "tp": 21,
+      "fp": 1,
+      "recall_pct": 27.3,
+      "r_cut": 0.5387,
+      "bonf005_tp": 2
+    },
+    "raw_spearman_rho_ge_090": {
+      "tp": 0,
+      "fp": 0,
+      "recall_pct": 0.0,
+      "rho77_range": [
+        0.4156,
+        0.786
+      ]
+    }
+  },
+  "exp2_full28_378pairs_605hw": {
+    "doppelgangR_ComBat_bonf05": {
+      "completed_pairs": 376,
+      "timed_out_180s_pairs": [
+        "GSE32646<->GSE66305",
+        "GSE66305<->GSE6861"
+      ],
+      "total_cpu_sec": 2261.9,
+      "all605_tp": 137,
+      "all605_recall_pct": 22.6,
+      "cross_alg_145_tp": 6,
+      "cross_alg_145_recall_pct": 4.1,
+      "same_norm_460_tp": 131,
+      "same_norm_460_recall_pct": 28.5,
+      "non_hw_flagged": 25,
+      "known_biorep5_captured": 2,
+      "unrelated_fp": 23
+    },
+    "doppelgangR_ComBat_bonf005": {
+      "all605_tp": 22,
+      "all605_recall_pct": 3.6,
+      "cross_alg_145_tp": 0,
+      "same_norm_460_tp": 22,
+      "non_hw_flagged": 2,
+      "known_biorep5_captured": 1,
+      "unrelated_fp": 1
+    },
+    "gene_zscore_OF_bonf05": {
+      "completed_pairs": 378,
+      "total_cpu_sec": 1684.7,
+      "all605_tp": 288,
+      "all605_recall_pct": 47.6,
+      "cross_alg_145_tp": 19,
+      "cross_alg_145_recall_pct": 13.1,
+      "same_norm_460_tp": 269,
+      "same_norm_460_recall_pct": 58.5,
+      "non_hw_flagged": 231,
+      "known_biorep5_captured": 3,
+      "new_distinct_chip_replicate_us97": "GSM505502(GSE20194)<->GSM590840(GSE23988) r=0.9292 (scanned 09/01/05 vs 12/07/05, ER pos vs neg)",
+      "unrelated_fp": 226,
+      "distinct_chip_same_patient_replicates_captured": 5,
+      "new_distinct_chip_replicate_peru49": "GSM508069(GSE20271)<->GSM615798(GSE25066) r=0.5364 (scanned 11/17/06 vs 09/22/06)"
+    },
+    "gene_zscore_OF_bonf005": {
+      "all605_tp": 60,
+      "all605_recall_pct": 9.9,
+      "cross_alg_145_tp": 1,
+      "same_norm_460_tp": 59,
+      "non_hw_flagged": 25,
+      "known_biorep5_captured": 3,
+      "new_distinct_chip_replicate_us97_captured": true,
+      "unrelated_fp": 21
+    },
+    "edge_by_edge": {
+      "GSE20194<->GSE20271": {
+        "n": 34,
+        "dg_cb05": 0,
+        "dg_cb005": 0,
+        "gz05": 0,
+        "gz005": 0
+      },
+      "GSE20194<->GSE22093": {
+        "n": 1,
+        "dg_cb05": 1,
+        "dg_cb005": 0,
+        "gz05": 1,
+        "gz005": 1
+      },
+      "GSE20194<->GSE25066": {
+        "n": 187,
+        "dg_cb05": 23,
+        "dg_cb005": 0,
+        "gz05": 186,
+        "gz005": 0
+      },
+      "GSE20271<->GSE22093": {
+        "n": 34,
+        "dg_cb05": 0,
+        "dg_cb005": 0,
+        "gz05": 0,
+        "gz005": 0
+      },
+      "GSE20271<->GSE25066": {
+        "n": 77,
+        "dg_cb05": 6,
+        "dg_cb005": 0,
+        "gz05": 19,
+        "gz005": 1
+      },
+      "GSE22093<->GSE25066": {
+        "n": 5,
+        "dg_cb05": 5,
+        "dg_cb005": 5,
+        "gz05": 5,
+        "gz005": 5
+      },
+      "GSE23988<->GSE25066": {
+        "n": 53,
+        "dg_cb05": 53,
+        "dg_cb005": 0,
+        "gz05": 53,
+        "gz005": 52
+      },
+      "GSE23988<->GSE42822": {
+        "n": 60,
+        "dg_cb05": 0,
+        "dg_cb005": 0,
+        "gz05": 0,
+        "gz005": 0
+      },
+      "GSE25066<->GSE42822": {
+        "n": 54,
+        "dg_cb05": 34,
+        "dg_cb005": 17,
+        "gz05": 24,
+        "gz005": 1
+      },
+      "GSE4779<->GSE6861": {
+        "n": 100,
+        "dg_cb05": 15,
+        "dg_cb005": 0,
+        "gz05": 0,
+        "gz005": 0
+      }
+    },
+    "fixed_threshold_sweep": [
+      {
+        "mode": "cb",
+        "thr": "0.85",
+        "all605": "547",
+        "cross271_145": "93",
+        "cross77": "51",
+        "same460": "454",
+        "biorep5": "5",
+        "other_nonhw": "1519689"
+      },
+      {
+        "mode": "cb",
+        "thr": "0.9",
+        "all605": "488",
+        "cross271_145": "50",
+        "cross77": "31",
+        "same460": "438",
+        "biorep5": "5",
+        "other_nonhw": "295002"
+      },
+      {
+        "mode": "cb",
+        "thr": "0.92",
+        "all605": "423",
+        "cross271_145": "11",
+        "cross77": "6",
+        "same460": "412",
+        "biorep5": "5",
+        "other_nonhw": "79952"
+      },
+      {
+        "mode": "cb",
+        "thr": "0.95",
+        "all605": "349",
+        "cross271_145": "0",
+        "cross77": "0",
+        "same460": "349",
+        "biorep5": "4",
+        "other_nonhw": "1302"
+      },
+      {
+        "mode": "cb",
+        "thr": "0.97",
+        "all605": "345",
+        "cross271_145": "0",
+        "cross77": "0",
+        "same460": "345",
+        "biorep5": "4",
+        "other_nonhw": "0"
+      },
+      {
+        "mode": "gz",
+        "thr": "0.5",
+        "all605": "508",
+        "cross271_145": "54",
+        "cross77": "26",
+        "same460": "454",
+        "biorep5": "5",
+        "other_nonhw": "543"
+      },
+      {
+        "mode": "gz",
+        "thr": "0.6",
+        "all605": "421",
+        "cross271_145": "7",
+        "cross77": "1",
+        "same460": "414",
+        "biorep5": "5",
+        "other_nonhw": "82"
+      },
+      {
+        "mode": "gz",
+        "thr": "0.7",
+        "all605": "357",
+        "cross271_145": "0",
+        "cross77": "0",
+        "same460": "357",
+        "biorep5": "4",
+        "other_nonhw": "6"
+      },
+      {
+        "mode": "gz",
+        "thr": "0.8",
+        "all605": "345",
+        "cross271_145": "0",
+        "cross77": "0",
+        "same460": "345",
+        "biorep5": "4",
+        "other_nonhw": "1"
+      },
+      {
+        "mode": "gz",
+        "thr": "0.9",
+        "all605": "329",
+        "cross271_145": "0",
+        "cross77": "0",
+        "same460": "329",
+        "biorep5": "4",
+        "other_nonhw": "1"
+      }
+    ],
+    "three_regime_breakdown": {
+      "same_alg_mas5_346": {
+        "n": 346,
+        "dg_cb05": 97,
+        "dg_cb05_pct": 28.0,
+        "dg_cb005": 5,
+        "gz05": 245,
+        "gz05_pct": 70.8,
+        "gz005": 58
+      },
+      "cross_alg_rma_mas5_114": {
+        "n": 114,
+        "dg_cb05": 34,
+        "dg_cb05_pct": 29.8,
+        "dg_cb005": 17,
+        "gz05": 24,
+        "gz05_pct": 21.1,
+        "gz005": 1
+      },
+      "cross_alg_dchip_mas5_145": {
+        "n": 145,
+        "dg_cb05": 6,
+        "dg_cb05_pct": 4.1,
+        "dg_cb005": 0,
+        "gz05": 19,
+        "gz05_pct": 13.1,
+        "gz005": 1
+      }
+    }
+  },
+  "exp3_stress_tests": {
+    "overlap_100pct_77v77": {
+      "n_runs": 1,
+      "n1": 77,
+      "n2": 77,
+      "total_truth": 77,
+      "cb05_tp": 0,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 0.0,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 0,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 0.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "overlap_75pct_103v103": {
+      "n_runs": 1,
+      "n1": 103,
+      "n2": 103,
+      "total_truth": 77,
+      "cb05_tp": 4,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 5.2,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 0,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 0.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "overlap_50pct_154v154": {
+      "n_runs": 1,
+      "n1": 154,
+      "n2": 154,
+      "total_truth": 77,
+      "cb05_tp": 0,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 0.0,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 2,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 2.6,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "overlap_full_178v508": {
+      "n_runs": 1,
+      "n1": 178,
+      "n2": 508,
+      "total_truth": 77,
+      "cb05_tp": 6,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 7.8,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 19,
+      "gz05_fp": 1,
+      "gz05_recall_pct": 24.7,
+      "gz005_tp": 1,
+      "gz005_recall_pct": 1.3
+    },
+    "small_n10_ov5": {
+      "n_runs": 5,
+      "n1": 10,
+      "n2": 10,
+      "total_truth": 25,
+      "cb05_tp": 4,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 16.0,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 0,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 0.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "small_n15_ov5": {
+      "n_runs": 5,
+      "n1": 15,
+      "n2": 15,
+      "total_truth": 25,
+      "cb05_tp": 8,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 32.0,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 7,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 28.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "small_n20_ov5": {
+      "n_runs": 5,
+      "n1": 20,
+      "n2": 20,
+      "total_truth": 25,
+      "cb05_tp": 14,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 56.0,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 11,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 44.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "small_n30_ov10": {
+      "n_runs": 5,
+      "n1": 30,
+      "n2": 30,
+      "total_truth": 50,
+      "cb05_tp": 11,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 22.0,
+      "cb005_tp": 0,
+      "cb005_recall_pct": 0.0,
+      "gz05_tp": 11,
+      "gz05_fp": 0,
+      "gz05_recall_pct": 22.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "small_n50_ov15": {
+      "n_runs": 5,
+      "n1": 50,
+      "n2": 50,
+      "total_truth": 75,
+      "cb05_tp": 19,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 25.3,
+      "cb005_tp": 2,
+      "cb005_recall_pct": 2.7,
+      "gz05_tp": 18,
+      "gz05_fp": 1,
+      "gz05_recall_pct": 24.0,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "subtype_ERneg271_vs_Full25066": {
+      "n_runs": 1,
+      "n1": 80,
+      "n2": 508,
+      "total_truth": 26,
+      "cb05_tp": 7,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 26.9,
+      "cb005_tp": 2,
+      "cb005_recall_pct": 7.7,
+      "gz05_tp": 6,
+      "gz05_fp": 1,
+      "gz05_recall_pct": 23.1,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    },
+    "subtype_ERneg271_vs_ERposSkew25066": {
+      "n_runs": 1,
+      "n1": 80,
+      "n2": 323,
+      "total_truth": 26,
+      "cb05_tp": 5,
+      "cb05_fp": 0,
+      "cb05_recall_pct": 19.2,
+      "cb005_tp": 1,
+      "cb005_recall_pct": 3.8,
+      "gz05_tp": 5,
+      "gz05_fp": 1,
+      "gz05_recall_pct": 19.2,
+      "gz005_tp": 0,
+      "gz005_recall_pct": 0.0
+    }
+  }
+}

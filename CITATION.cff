@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or curated provenance bundle, please cite our manuscript."
+type: software
+title: "CELHeaderAudit: Pre-Download 8 KB CEL Header Fingerprinting and Validation Leakage Audit"
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+authors:
+  - family-names: Huang
+    given-names: Tai
+    orcid: "https://orcid.org/0009-0008-1559-3474"
+    affiliation: "School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: Hou
+    given-names: Kai
+    affiliation: "School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: Liu
+    given-names: Ge-Liang
+    affiliation: "School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: Feng
+    given-names: Qing
+    affiliation: "School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: Wang
+    given-names: Yang
+    email: "wy15200099003@163.com"
+    affiliation: "School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: He
+    given-names: Peifeng
+    email: "hepeifeng2006@126.com"
+    affiliation: "School of Management & Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+repository-code: "https://github.com/sandy9707/CELHeaderAudit"
+url: "https://github.com/sandy9707/CELHeaderAudit"
+keywords:
+  - Affymetrix CEL fingerprinting
+  - microarray deduplication
+  - validation leakage
+  - neoadjuvant breast cancer
+  - Gene Expression Omnibus
+  - doppelgangR benchmark

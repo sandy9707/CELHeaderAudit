@@ -1,0 +1,203 @@
+{
+  "GSE25055_total": 310,
+  "GSE25065_total": 198,
+  "pCR_and_RCB_II_III_contradictions": 0,
+  "rcb_derived_counts": {
+    "GSE25055": {
+      "RCB-III": 79,
+      "NA": 9,
+      "RCB-II": 136,
+      "RCB-0 (derived: pCR & RCB-0/I)": 57,
+      "RCB-I (derived: RD & RCB-0/I)": 29
+    },
+    "GSE25065": {
+      "NA": 82,
+      "RCB-II": 53,
+      "RCB-III": 31,
+      "RCB-0 (derived: pCR & RCB-0/I)": 23,
+      "RCB-I (derived: RD & RCB-0/I)": 9,
+      "MDACC_adjuvant_only_15": 15
+    }
+  },
+  "pcr_by_rcb_crosstab": {
+    "GSE25055": {
+      "RD | RCB-III": 79,
+      "RD | NA": 5,
+      "RD | RCB-II": 136,
+      "pCR | RCB-0/I": 57,
+      "NA | NA": 4,
+      "RD | RCB-0/I": 29
+    },
+    "GSE25065": {
+      "RD | NA": 47,
+      "pCR | NA": 19,
+      "RD | RCB-II": 53,
+      "RD | RCB-III": 31,
+      "pCR | RCB-0/I": 23,
+      "RD | RCB-0/I": 9,
+      "NA | NA": 16
+    }
+  },
+  "GSE25065_source_totals": {
+    "USO": 54,
+    "MDACC": 86,
+    "LBJ/IN/GEI": 58
+  },
+  "GSE25065_JAMA_Table2_and_Table5_denominator_closure": {
+    "source_reference": "Hatzis et al., JAMA 2011;305(18):1873-1881 (PMC5638042), Table 2 & Table 5 verified from PMC XML",
+    "total_GSE25065_gsms": 198,
+    "jama_table2_regimen_timing_partition_198": {
+      "entirely_neoadjuvant": 165,
+      "entirely_neoadjuvant_detail": "73 (T x 12 -> FAC x 4 -> Sx) + 92 (TxX x 4 -> FEC x 4 -> Sx)",
+      "partial_neoadjuvant_post_sx_taxane": 18,
+      "partial_neoadjuvant_detail": "18 (FAC/FEC x 6 -> Sx -> T x 12); 15 of these non-neoadjuvant-taxane patients are individually tracked via complete 77-pair GSE20271 hardware-fingerprint backfill (ARB_016: 13 FAC x 6 + Taxol post Sx [12 filename-matched + 1 truncated-filename ARR_0415 GSM508037<->GSM615802], 2 FEC x 6 only; 14 with RCB, 1 with RCB=NA)",
+      "entirely_adjuvant": 15,
+      "entirely_adjuvant_detail": "12 (Sx -> T x 12 -> FAC/FEC x 4) + 2 (Sx -> TxX x 4 -> FEC x 4) + 1 (Sx -> Tx x 4 -> FEC x 4); individually identified as MDA002-MDA018 (GSM615756-GSM615770). GEO GSE25065 type_taxane codes 13 Taxol (MDA002, MDA006-MDA016, MDA018) and 2 Taxotere (MDA003/GSM615757, MDA005/GSM615758), meaning 1 of the 13 Taxol-coded MDAxxx adjuvant cases corresponds to the single JAMA Table 2 Sx->Tx patient (unattributable to a specific MDAxxx ID without hospital chart linkage because GEO omits individual adjuvant regimen strings)."
+    },
+    "geo_matrix_pCR_NA_cases_total": 16,
+    "geo_matrix_pCR_NA_breakdown_by_source": {
+      "MDACC_entirely_adjuvant": 15,
+      "LBJ_IN_GEI_PERU06_missing_outcome": 1
+    },
+    "geo_matrix_neoadjuvant_with_pCR_RD": 182,
+    "geo_matrix_neoadjuvant_with_RCB": 116,
+    "geo_matrix_source_by_pcr_and_rcb_exact": {
+      "MDACC_total": 86,
+      "MDACC_entirely_adjuvant_pCR_NA_RCB_NA": 15,
+      "MDACC_neoadjuvant_with_pCR_total": 71,
+      "MDACC_neoadjuvant_with_pCR_and_RCB": 64,
+      "MDACC_neoadjuvant_with_pCR_without_RCB": 7,
+      "LBJ_IN_GEI_total": 58,
+      "LBJ_IN_GEI_PERU06_pCR_NA_RCB_NA": 1,
+      "LBJ_IN_GEI_neoadjuvant_with_pCR_total": 57,
+      "LBJ_IN_GEI_neoadjuvant_with_pCR_and_RCB": 52,
+      "LBJ_IN_GEI_neoadjuvant_with_pCR_without_RCB": 5,
+      "USO_total": 54,
+      "USO_neoadjuvant_with_pCR_without_RCB": 54,
+      "USO_with_RCB": 0,
+      "closure_check_pcr": "71 + 57 + 54 = 182",
+      "closure_check_rcb": "64 + 52 + 0 = 116"
+    },
+    "jama_table5_validation_denominators_reconciliation": {
+      "table5_pCR_N": 162,
+      "table5_pCR_reconciliation": "198 total - 15 entirely adjuvant - 1 PERU06 missing pCR = 182 GEO pCR-evaluable; excluding the 18 partial-neoadjuvant (FAC/FEC x 6 -> Sx -> T x 12) patients who did not receive pre-operative taxane leaves 164 (165 entirely neoadjuvant - 1 PERU06), with 2 residual Table 5 protocol exclusions yielding N=162 (25% pCR).",
+      "table5_pCR_or_RCB_I_N": 101,
+      "table5_pCR_or_RCB_I_reconciliation": "116 GEO RCB-evaluable (64 MDACC + 52 LBJ/IN/GEI) minus 15 exclusions (14 individually tracked partial-neoadjuvant RCB cases via complete 77-pair hardware backfill ARB_016 + 1 residual Table 5 protocol exclusion) yields N=101 (30% pCR/RCB-I).",
+      "table5_residual_traceability": "Published JAMA Table 5 omits patient-level IDs: residual -2 in pCR (182 - 18 partial-neoadj = 164 vs Table 5 N=162) and -1 in pCR/RCB-I (116 - 14 tracked partial-neoadj RCB = 102 vs Table 5 N=101) represent unattributable protocol exclusions that cannot be assigned to specific GSM IDs without external trial worksheets."
+    },
+    "pCR_NA_detail": [
+      [
+        "GSM615756",
+        "MDA002",
+        "MDACC",
+        "NA",
+        "3.4031485284052"
+      ],
+      [
+        "GSM615757",
+        "MDA003",
+        "MDACC",
+        "NA",
+        "0.763860369609856"
+      ],
+      [
+        "GSM615758",
+        "MDA005",
+        "MDACC",
+        "NA",
+        "4.17248459958932"
+      ],
+      [
+        "GSM615759",
+        "MDA006",
+        "MDACC",
+        "NA",
+        "3.93702943189596"
+      ],
+      [
+        "GSM615760",
+        "MDA007",
+        "MDACC",
+        "NA",
+        "3.81382614647502"
+      ],
+      [
+        "GSM615761",
+        "MDA008",
+        "MDACC",
+        "NA",
+        "5.01574264202601"
+      ],
+      [
+        "GSM615762",
+        "MDA009",
+        "MDACC",
+        "NA",
+        "3.18685831622177"
+      ],
+      [
+        "GSM615763",
+        "MDA010",
+        "MDACC",
+        "NA",
+        "6.08624229979466"
+      ],
+      [
+        "GSM615764",
+        "MDA011",
+        "MDACC",
+        "NA",
+        "5.59342915811088"
+      ],
+      [
+        "GSM615765",
+        "MDA012",
+        "MDACC",
+        "NA",
+        "4.58042436687201"
+      ],
+      [
+        "GSM615766",
+        "MDA013",
+        "MDACC",
+        "NA",
+        "5.06502395619439"
+      ],
+      [
+        "GSM615767",
+        "MDA014",
+        "MDACC",
+        "NA",
+        "4.56125941136208"
+      ],
+      [
+        "GSM615768",
+        "MDA015",
+        "MDACC",
+        "NA",
+        "5.1772758384668"
+      ],
+      [
+        "GSM615769",
+        "MDA016",
+        "MDACC",
+        "NA",
+        "1.70294318959617"
+      ],
+      [
+        "GSM615770",
+        "MDA018",
+        "MDACC",
+        "NA",
+        "1.69472963723477"
+      ],
+      [
+        "GSM615790",
+        "PERU06",
+        "LBJ/IN/GEI",
+        "NA",
+        "0.511978097193703"
+      ]
+    ]
+  }
+}

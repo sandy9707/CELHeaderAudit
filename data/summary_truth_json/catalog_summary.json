@@ -1,0 +1,432 @@
+{
+  "version": "v1.0.0",
+  "catalog_total_series": 281,
+  "master_denominator_crosswalk": {
+    "q0_fixed_snapshot_series": 281,
+    "excluded_series": 64,
+    "non_excluded_catalog_series": 217,
+    "non_excluded_matrix_bearing_catalog_series": 215,
+    "non_excluded_zero_matrix_catalog_series": 2,
+    "non_excluded_zero_matrix_accessions": [
+      "GSE123832",
+      "GSE205568"
+    ],
+    "external_benchmark_series_audited_outside_q0": 2,
+    "external_benchmark_accessions": [
+      "GSE6861",
+      "GSE22358"
+    ],
+    "total_audited_accessions_217_plus_2": 219,
+    "total_matrix_bearing_series_audited_215_plus_2": 217,
+    "total_platform_matrix_headers": 264,
+    "supported_response_linked_series_all": 81,
+    "tier1_sample_matrix_verified_series": 71,
+    "tier1a_seed_triad_series": 4,
+    "tier1b_non_seed_matrix_verified_series": 67,
+    "tier1_on_tx_paired_ratio_excluded_from_baseline_pool": [
+      "GSE130787 (n=89 ch2=2wk on-tx vs ch1=baseline; n_baseline=0, analysis_eligible=false_on_tx_paired_ratio)"
+    ],
+    "tier2_cohort_level_series_analysis_eligible_false": 10,
+    "parent_superseries_4_all_tier1": [
+      "GSE130788",
+      "GSE16716",
+      "GSE25066",
+      "GSE66399"
+    ],
+    "leaf_assay_series_total": 77,
+    "leaf_assay_series_tier1_total": 67,
+    "leaf_assay_series_tier1_baseline_eligible": 66,
+    "leaf_assay_series_tier2": 10,
+    "leaf_affymetrix_series": 31,
+    "leaf_non_affymetrix_series": 46,
+    "supported_rows_with_has_cel_files_1": 34,
+    "has_cel_files_34_vs_33_note": "31 Affy leaf + 2 breast Affy parents (GSE25066, GSE66399) = 33 breast Affy Series; multi-cancer MAQC-II parent GSE16716 also has has_cel_files=1, giving 34 rows total in supported_81_reconciled.tsv.",
+    "nominal_study_families_all_81": 61,
+    "hardware_disjoint_connected_components_all_81": 56,
+    "nominal_study_families_tier1": 51,
+    "hardware_disjoint_connected_components_tier1": 46,
+    "multi_family_hardware_connected_component_6fam": [
+      "STUDY_GSE20271",
+      "STUDY_GSE22093",
+      "STUDY_GSE37946",
+      "STUDY_HATZIS_2011",
+      "STUDY_MAQC2_BR",
+      "STUDY_USO_02103"
+    ],
+    "leaf_tumor_bulk_transcriptome_baseline_all": 63,
+    "leaf_tumor_bulk_transcriptome_baseline_tier1": 55,
+    "leaf_tumor_bulk_transcriptome_baseline_tier1_nominal_families": 45,
+    "supported_sequencing_series_total": 22,
+    "supported_sequencing_series_with_samn_links": 20,
+    "supported_sequencing_series_with_srx_links": 15,
+    "supported_sequencing_series_samn_only_controlled_access": [
+      "GSE160568",
+      "GSE192341",
+      "GSE191127",
+      "GSE164458",
+      "GSE123845"
+    ],
+    "supported_sequencing_series_count_matrix_only_no_samn_srx": [
+      "GSE341672",
+      "GSE319641"
+    ],
+    "affymetrix_68_series_5718_gsm_bridge": {
+      "total_cel_bearing_affy_series": 68,
+      "total_unique_cel_gsms_dedup_across_superseries": 5718,
+      "supported_breast_affy_series": 33,
+      "supported_breast_affy_breakdown": "31 supported leaf Series + 2 breast Affy parents (GSE25066, GSE66399; multi-cancer GSE16716 excluded from 68); SUPER_SUB_MAP eliminates parent/subseries GSM double-counting -> exact 3,331 unique supported Affy GSMs",
+      "non_supported_and_external_affy_series": 35,
+      "non_supported_and_external_breakdown": "34 non-excluded q0 unknown/conflict Series + 1 external benchmark (GSE6861; GSE22358 is Agilent non-Affy) -> exact 2,387 unique non-supported/external Affy GSMs (3,331 + 2,387 = 5,718 exact)"
+    }
+  },
+  "catalog_source_status_counts": {
+    "excluded": 64,
+    "unknown": 46,
+    "core_supported": 156,
+    "mixed_scope": 15
+  },
+  "catalog_path_counts": {
+    "excluded": 64,
+    "unknown": 134,
+    "supported": 81,
+    "conflict": 2
+  },
+  "unknown_134_detailed_breakdown": {
+    "unknown|A=unknown|B=unknown|C=unknown": 44,
+    "core_supported|A=supported|B=supported|C=unknown": 39,
+    "core_supported|A=supported|B=unknown|C=unknown": 29,
+    "mixed_scope|A=unknown|B=unknown|C=unknown": 7,
+    "core_supported|A=supported|B=unknown|C=supported": 5,
+    "mixed_scope|A=supported|B=supported|C=unknown": 5,
+    "mixed_scope|A=supported|B=unknown|C=unknown": 2,
+    "core_supported|A=unknown|B=unknown|C=unknown": 2,
+    "unknown|A=unknown|B=supported|C=unknown": 1
+  },
+  "evidence_granularity_hierarchy": {
+    "all_response_linked_series_total": 81,
+    "tier1_sample_matrix_verified_series_total": 71,
+    "tier1a_seed_triad_series": 4,
+    "tier1b_non_seed_series": 67,
+    "tier2_cohort_level_series": 10,
+    "tier2_accessions": [
+      "GSE319641",
+      "GSE289825",
+      "GSE245132",
+      "GSE279219",
+      "GSE232764",
+      "GSE182951",
+      "GSE122630",
+      "GSE52322",
+      "GSE19697",
+      "GSE8465"
+    ],
+    "leaf_assay_series_77_split": {
+      "total_leaf": 77,
+      "tier1_leaf_total": 67,
+      "tier1_leaf_baseline_with_joint_gsms": 66,
+      "tier1_leaf_on_tx_paired_ratio_excl_baseline": [
+        "GSE130787"
+      ],
+      "tier2_leaf_cohort_only": 10,
+      "affymetrix_leaf_series": 31,
+      "non_affymetrix_leaf_series": 46,
+      "sum_leaf_matrix_gsms": 10558,
+      "tier1_leaf_baseline_pretx_gsms": 8620,
+      "tier1_leaf_joint_baseline_and_pathology_gsms": 8560
+    },
+    "deduplication_upper_bounds_ceilings": {
+      "leaf_77_after_affy_hw_dedup_only_upper_bound": 10016,
+      "leaf_77_after_affy_and_within_modality_ispy2_nri_upper_bound": 9246,
+      "tier1_joint_baseline_raw_gsms": 8560,
+      "tier1_joint_net_within_modality_assay_upper_bound": 7249,
+      "tier1_joint_net_unique_patient_upper_bound": 6311,
+      "cross_modality_deductions_breakdown": {
+        "ispy2_rppa_in_mrna": 838,
+        "cherlob_snp_in_mrna": 58,
+        "dfhcc_snp_in_mrna": 42,
+        "total_cross_modality_deducted": 938
+      },
+      "tier1_scale_hierarchy": "10,558 raw leaf GSMs (77 leaf) -> 8,620 Tier-1 baseline / 8,560 Tier-1 joint baseline+pathology GSMs (66 baseline leaf) -> 7,249 Tier-1 net within-modality assay upper bound -> 6,311 Tier-1 net unique-patient upper bound (after removing 938 verified cross-modality overlaps across I-SPY2/CHER-LOB/DFHCC; ceiling not verified patient count) -> 569 Tier-1a fully harmonized seed-triad patients; 55 Tier-1 baseline tumor bulk-transcriptome cohorts (all n>=11).",
+      "small_series_note": "Both 7,249 (within-modality assay upper bound) and 6,311 (unique-patient upper bound after removing 838 I-SPY2 RPPA-in-mRNA, 58 CHER-LOB SNP-in-mRNA, and 42 DFHCC SNP-in-mRNA cross-modality overlaps) include Tier-1b pilot GSE188743 (n=6, catalog_pilot_n_lt_10) and Tier-1b blood cohort GSE260989 (n=14 total / 7 baseline blood GSMs; sample_size_tier=ge10 is defined on n_matrix_gsm)."
+    },
+    "tumor_bulk_transcriptome_baseline_leaf_cohorts": {
+      "all_evidence_linked_total": 63,
+      "all_nominal_families": 53,
+      "tier1_sample_matrix_verified_total": 55,
+      "tier1_min_joint_baseline_and_pathology_gsm": 11,
+      "tier1_nominal_families": 45,
+      "tier2_cohort_only_in_tumor_bulk": [
+        "GSE319641",
+        "GSE245132",
+        "GSE279219",
+        "GSE232764",
+        "GSE122630",
+        "GSE52322",
+        "GSE19697",
+        "GSE8465"
+      ]
+    },
+    "nominal_study_families_vs_hardware_connected_components": {
+      "all_81_nominal_study_families": 61,
+      "all_81_hardware_disjoint_connected_components": 56,
+      "tier1_nominal_study_families": 51,
+      "tier1_hardware_disjoint_connected_components": 46,
+      "reassignment_note": "GSE32646 (115/115 bit-identical inside GSE230881) merged into STUDY_GSE230881 (-1); GSE122630 (Tier-2 NEO trial, n=95) reassigned out of STUDY_ISPY2 into STUDY_GSE122630 (+1), leaving 61 nominal families (51 Tier-1). Because 6 nominal families (STUDY_MAQC2_BR, STUDY_HATZIS_2011, STUDY_USO_02103, STUDY_GSE20271, STUDY_GSE22093, STUDY_GSE37946) share Affymetrix hardware chips, hardware-disjoint connected components total 56 (46 Tier-1)."
+    },
+    "tier1a_vs_tier1b_exact_row_domains": {
+      "tier1_67_leaf_total_matrix_gsms": 9808,
+      "tier1_67_leaf_baseline_gsms": 8620,
+      "tier1_67_leaf_joint_base_path_gsms": 8560,
+      "tier1_67_leaf_non_baseline_or_excl_gsms": 1188,
+      "tier1a_3_leaf_plus_1_parent": {
+        "leaf_matrix_gsms": 786,
+        "baseline_gsms": 771,
+        "joint_gsms": 766,
+        "unique_patients_all": 569,
+        "neoadj_patients": 554,
+        "flagged_adjuvant_patients": 15,
+        "patients_inside_8560_joint_universe": 549,
+        "note": "549 = 532 dedup_552 eval + 17 MAQC_Q; remaining 20 = 15 MDACC adjuvant + 5 neoadj pCR=NA (NOT nested inside 8,560->6,311)"
+      },
+      "tier1b_64_leaf_plus_3_parents": {
+        "leaf_breakdown": "62 baseline analysis_eligible=true + 1 pilot GSE188743 (n=6) + 1 on-tx paired-ratio GSE130787 (n=89, 0 baseline)",
+        "leaf_matrix_gsms": 9022,
+        "baseline_gsms": 7849,
+        "joint_gsms": 7794
+      }
+    }
+  },
+  "supported_81_analysis_eligibility_counts": {
+    "true": 65,
+    "false": 10,
+    "catalog_pilot_n_lt_10": 1,
+    "parent_superseries_use_leaf_subseries": 4,
+    "false_on_tx_paired_ratio": 1,
+    "operational_label_note": "Operational analysis-eligibility flags (not mutually exclusive biological evidence categories); Tier-1/Tier-2 defines evidence granularity."
+  },
+  "series_level_81_modality_counts_incl_4_parents": {
+    "Microarray_mRNA": 48,
+    "RNA-seq_bulk": 20,
+    "Protein_RPPA": 3,
+    "Non-coding_RNA": 2,
+    "Targeted_Panel": 2,
+    "CopyNumber_SNP": 2,
+    "scRNA-seq": 1,
+    "Methylation": 1,
+    "Multi-omic_mRNA_and_SNP": 1,
+    "Other_or_Mixed": 1
+  },
+  "leaf_level_77_modality_counts_excl_4_parents": {
+    "Microarray_mRNA": 45,
+    "RNA-seq_bulk": 20,
+    "Protein_RPPA": 3,
+    "Non-coding_RNA": 2,
+    "Targeted_Panel": 2,
+    "CopyNumber_SNP": 2,
+    "scRNA-seq": 1,
+    "Methylation": 1,
+    "Other_or_Mixed": 1
+  },
+  "series_level_81_specimen_counts": {
+    "Tumor_tissue": 78,
+    "Blood_or_LiquidBiopsy": 2,
+    "Mixed_Tumor_and_PBMC": 1
+  },
+  "series_level_81_treatment_class_counts": {
+    "Chemotherapy": 50,
+    "Anti-HER2_plus_Chemo": 17,
+    "Platform_Multi-arm": 8,
+    "Targeted_or_Novel": 4,
+    "Immunotherapy_based": 2
+  },
+  "sra_biosample_and_non_affymetrix_screen": {
+    "all_217_matrices_unique_samn": 6756,
+    "all_217_matrices_unique_srx": 5544,
+    "supported_81_series_with_sra_or_biosample_links": 20,
+    "supported_81_bulk_rnaseq_with_sra_links": "18/20 (sole 2 without SRA links are 2026 count-matrix-only releases GSE341672 & GSE319641; plus 1 scRNA-seq GSE289825 & 1 exosomal ncRNA-seq GSE182951 = 20 sequencing Series)",
+    "supported_81_unique_samn": 1948,
+    "supported_81_unique_srx": 1092,
+    "cross_series_shared_samn_involving_supported_81_across_all_217_matrices": 0,
+    "cross_series_shared_srx_involving_supported_81_across_all_217_matrices": 0,
+    "sequencing_series_20_of_22_exact_breakdown": "22 total supported sequencing Series (20 RNA-seq_bulk + 1 scRNA-seq [GSE289825] + 1 exosomal ncRNA-seq [GSE182951]): 20 carry SAMN (15 public SRX; 5 controlled SAMN-only leaving 856/1,948=43.9% without SRX); 2 count-matrix-only (GSE341672, GSE319641).",
+    "samn_reupload_limitation": "Zero SAMN/SRX collisions rules out explicit NCBI ID reuse only, NOT re-uploads under newly minted BioSample IDs.",
+    "within_family_ispy2_overlap_summary": "STUDY_ISPY2 (8 Tier-1 Agilent/RPPA Series, 2,698 GSMs) accounts for all 221/221 exact non-Affy title matches; GSE181574 (127/127), GSE180962 (233/233), and GSE149322 (150/150) are 100% subsets of GSE194040 (511 redundant mRNA GSMs; 1,092 unique mRNA patients) and all 838 RPPA patients (257 duplicate RPPA GSMs) are paired subsets of GSE194040 mRNA."
+  },
+  "clinical_conflict_exact_closure_127_plus_25_eq_152": {
+    "counting_units_strictly_separated": "Both counting units reported side-by-side without mixing: (1) Pair-Field Record = unique (array_cluster_id, series_pair, field) across the 789 cross-Series Affymetrix hardware pairs; (2) Cluster-Field Record = unique (array_cluster_id, field).",
+    "track_a_automated_8_fields": {
+      "pair_field_records": 127,
+      "cluster_field_records": 103,
+      "unique_clusters": 85,
+      "by_field_pairs_and_clusters": {
+        "AGE": {
+          "pair_field_records": 37,
+          "cluster_field_records": 34
+        },
+        "T_STAGE": {
+          "pair_field_records": 29,
+          "cluster_field_records": 22
+        },
+        "ER": {
+          "pair_field_records": 19,
+          "cluster_field_records": 11
+        },
+        "GRADE": {
+          "pair_field_records": 19,
+          "cluster_field_records": 15
+        },
+        "PR": {
+          "pair_field_records": 8,
+          "cluster_field_records": 7
+        },
+        "N_BIN": {
+          "pair_field_records": 7,
+          "cluster_field_records": 7
+        },
+        "PCR": {
+          "pair_field_records": 4,
+          "cluster_field_records": 3
+        },
+        "HER2": {
+          "pair_field_records": 4,
+          "cluster_field_records": 4
+        }
+      },
+      "core_4_fields_PCR_ER_PR_HER2": {
+        "pair_field_records": 35,
+        "cluster_field_records": 25,
+        "unique_clusters": 23,
+        "multi_field_cluster": "ARR_0448 (ER+PR+HER2)",
+        "rule_coverage": "100% (35/35 pair-field, 25/25 cluster-field, 23/23 clusters) codified by ARB_001-ARB_014"
+      },
+      "named_demo_staging_ARB019_ARB020": {
+        "pair_field_records": 8,
+        "cluster_field_records": 8,
+        "unique_clusters": 8,
+        "overlap_with_core_23": "1 cluster (ARR_0258: HER2 in ARB_006 + 10yr age in ARB_019) -> 30 unique clusters across 43 pair-field / 33 cluster-field named Track-A records"
+      },
+      "cataloged_non_core_dual_track": {
+        "pair_field_records": 84,
+        "cluster_field_records": 70,
+        "pair_field_breakdown": {
+          "AGE_minor_1yr": 34,
+          "T_STAGE": 29,
+          "GRADE": 19,
+          "N_BIN_non_Osaka": 2
+        }
+      }
+    },
+    "track_b_targeted_9th_domain_TREATMENT_PHASE": {
+      "pair_field_records": 25,
+      "cluster_field_records": 24,
+      "unique_clusters": 24,
+      "breakdown_pair_vs_cluster": {
+        "ARB_016_FAC_postSx_crossover": {
+          "pair_field": 18,
+          "cluster_field": 18,
+          "note": "GSE20271<->GSE25066/25065 only (verified GSE22093 has no per-sample treatment field on 4 shared clusters ARR_0089-0092)"
+        },
+        "ARB_017_USO_trastuzumab": {
+          "pair_field": 5,
+          "cluster_field": 4,
+          "note": "3 two-way GSE42822<->GSE23988 pairs + 2 conflicting pairs in 3-way cluster ARR_0055 (GSE42822<->GSE23988 & GSE42822<->GSE25066/25065)"
+        },
+        "ARB_015_M791_untreated": {
+          "pair_field": 1,
+          "cluster_field": 1
+        },
+        "ARB_018_M154_Tonly": {
+          "pair_field": 1,
+          "cluster_field": 1
+        }
+      },
+      "field_domain_overlap_with_track_a": 0
+    },
+    "cluster_overlap_track_a_85_and_track_b_24": {
+      "count": 3,
+      "clusters": [
+        "ARR_0055",
+        "ARR_0102",
+        "ARR_0103"
+      ],
+      "overlap_with_named_30": 0
+    },
+    "grand_total_9_domains": {
+      "pair_field_records": 152,
+      "cluster_field_records": 127,
+      "unique_clusters": 106,
+      "named_20_rules_ARB001_to_ARB020": {
+        "pair_field_records": 68,
+        "cluster_field_records": 57,
+        "unique_clusters": 54
+      },
+      "cataloged_non_core_preserved": {
+        "pair_field_records": 84,
+        "cluster_field_records": 70,
+        "unique_clusters_non_core_only": 52
+      },
+      "exact_identities": "Pair-Field: 127 + 25 = 152 (68 named + 84 non-core); Cluster-Field: 103 + 24 = 127 (57 named + 70 non-core); Unique Clusters: 85 + 24 - 3 = 106 (54 named + 52 non-core-only)."
+    }
+  },
+  "master_arbitration_tier_counts": {
+    "unresolved_flagged_for_sensitivity": 4,
+    "resolved_by_primary_source": 11,
+    "definition_dependent_or_dual_provenance": 5
+  },
+  "taxonomy_corrections_vs_initial_scan": [
+    {
+      "acc": "GSE289825",
+      "field": "specimen_type",
+      "old": "Tumor_tissue",
+      "new": "Mixed_Tumor_and_PBMC"
+    },
+    {
+      "acc": "GSE260989",
+      "field": "specimen_type",
+      "old": "Tumor_tissue",
+      "new": "Blood_or_LiquidBiopsy"
+    },
+    {
+      "acc": "GSE207248",
+      "field": "treatment_class",
+      "old": "Chemotherapy",
+      "new": "Anti-HER2_plus_Chemo"
+    },
+    {
+      "acc": "GSE194040",
+      "field": "modality",
+      "old": "Protein_RPPA",
+      "new": "Microarray_mRNA"
+    },
+    {
+      "acc": "GSE122630",
+      "field": "study_family_id",
+      "old": "STUDY_ISPY2",
+      "new": "STUDY_GSE122630"
+    },
+    {
+      "acc": "GSE130787",
+      "field": "baseline_timepoint",
+      "old": "89_baseline",
+      "new": "0_baseline_89_on_tx_paired_ratio"
+    },
+    {
+      "acc": "GSE66399",
+      "field": "modality",
+      "old": "CopyNumber_SNP",
+      "new": "Multi-omic_mRNA_and_SNP"
+    },
+    {
+      "acc": "GSE41656",
+      "field": "treatment_class",
+      "old": "Chemotherapy",
+      "new": "Anti-HER2_plus_Chemo"
+    },
+    {
+      "acc": "GSE32646",
+      "field": "study_family_id",
+      "old": "STUDY_GSE32646",
+      "new": "STUDY_GSE230881"
+    }
+  ]
+}

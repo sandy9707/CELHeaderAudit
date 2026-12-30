@@ -1,0 +1,62 @@
+study_family_id	hw_connected_component	study_family_name	n_series	has_tier1_matrix_verified	analysis_eligible	series_list	reconciled_modalities	treatment_classes	reconciled_specimen_types	leaf_matrix_gsms	leaf_tier1_joint_base_path_gsms
+STUDY_ISPY2	SINGLETON_STUDY_ISPY2	I-SPY2 Adaptive Platform Trial (8 Tier-1 Agilent mRNA/RPPA Series; 1,092 unique patients)	8	1	true	GSE298828;GSE196093;GSE194040;GSE181574;GSE180962;GSE173839;GSE150575;GSE149322	Microarray_mRNA;Protein_RPPA	Platform_Multi-arm	Tumor_tissue	2698	2692
+STUDY_MAQC2_BR	HW_COMP_MDACC_USO_HATZIS_6FAM	MAQC-II Breast Cancer Project (Shi/Popovici 2010)	2	1	true	GSE20194;GSE16716	Microarray_mRNA	Chemotherapy	Tumor_tissue	278	278
+STUDY_HATZIS_2011	HW_COMP_MDACC_USO_HATZIS_6FAM	Hatzis JAMA 2011 Taxane-Anthracycline Consortium (MDACC/USO/I-SPY1/Peru/Spain)	3	1	true	GSE25066;GSE25065;GSE25055	Microarray_mRNA	Chemotherapy	Tumor_tissue	508	488
+STUDY_GSE164458	SINGLETON_STUDY_GSE164458	BrighTNess Phase III TNBC Trial (AFT-04) Pre-Treatment Tumor RNA-seq	1	1	true	GSE164458	RNA-seq_bulk	Chemotherapy	Tumor_tissue	482	482
+STUDY_GSE186102	SINGLETON_STUDY_GSE186102	SOLTI-1007-NeoEribulin Phase II HER2-Negative Neoadjuvant Eribulin Trial	1	1	true	GSE186102	Targeted_Panel	Targeted_or_Novel	Tumor_tissue	473	163
+STUDY_GSE319641	SINGLETON_STUDY_GSE319641	NeoTRIP Trial Pre- and On-Treatment Tumor RNA-seq (Tier-2)	1	0	false	GSE319641	RNA-seq_bulk	Chemotherapy	Tumor_tissue	401	0
+STUDY_ISPY1	SINGLETON_STUDY_ISPY1	I-SPY1 Trial (CALGB 150007/150012; GSE32603 + GSE22226)	2	1	true	GSE32603;GSE22226	Microarray_mRNA	Chemotherapy	Tumor_tissue	398	282
+STUDY_LCCC_HER2	SINGLETON_STUDY_LCCC_HER2	Neoadjuvant Trastuzumab/Lapatinib Phase II Trial (LCCC / GSE130788: 110 baseline GSE130786 + 89 on-tx ratio GSE130787)	3	1	true	GSE130788;GSE130787;GSE130786	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	199	110
+STUDY_CHERLOB	SINGLETON_STUDY_CHERLOB	CHER-LOB HER2-Positive Randomized Neoadjuvant Trial (GSE66399: mRNA + SNP)	3	1	true	GSE66399;GSE66398;GSE66305	CopyNumber_SNP;Microarray_mRNA;Multi-omic_mRNA_and_SNP	Anti-HER2_plus_Chemo	Tumor_tissue	156	154
+STUDY_GSE243375	SINGLETON_STUDY_GSE243375	HER2 Heterogeneity and Response in HER2-Positive Breast Cancer (NCT02326974)	1	1	true	GSE243375	RNA-seq_bulk	Anti-HER2_plus_Chemo	Tumor_tissue	287	242
+STUDY_GSE41998	SINGLETON_STUDY_GSE41998	Neoadjuvant Doxorubicin/Cyclophosphamide Followed by Ixabepilone vs Paclitaxel Trial	1	1	true	GSE41998	Microarray_mRNA	Chemotherapy	Tumor_tissue	279	273
+STUDY_GSE230881	SINGLETON_STUDY_GSE230881	Osaka University IRSN-23 Cohort (GSE230881 [2023] enclosing 115/115 bit-identical GSE32646 [2012])	2	1	true	GSE230881;GSE32646	Microarray_mRNA	Anti-HER2_plus_Chemo;Chemotherapy	Tumor_tissue	378	378
+STUDY_GSE123845	SINGLETON_STUDY_GSE123845	Longitudinal Multi-Omics and Immune Profiling During Neoadjuvant Chemotherapy	1	1	true	GSE123845	RNA-seq_bulk	Chemotherapy	Tumor_tissue	227	112
+STUDY_GSE122630	SINGLETON_STUDY_GSE122630	NEO Trial Longitudinal Neoadjuvant Chemotherapy Tumor RNA-seq (50 patients, 95 samples; Tier-2)	1	0	false	GSE122630	RNA-seq_bulk	Chemotherapy	Tumor_tissue	95	0
+STUDY_GSE163882	SINGLETON_STUDY_GSE163882	Multi-Center Retrospective Evaluation of RNA Expression Classifier for pCR	1	1	true	GSE163882	RNA-seq_bulk	Chemotherapy	Tumor_tissue	222	222
+STUDY_DFHCC_CISPLATIN	SINGLETON_STUDY_DFHCC_CISPLATIN	DFHCC 04-183 / 06-202 Cisplatin-Based TNBC Neoadjuvant Trials (42 verified SNP-in-mRNA cross-modality overlaps)	3	1	true	GSE103668;GSE28330;GSE18864	CopyNumber_SNP;Microarray_mRNA	Chemotherapy	Tumor_tissue	212	106
+STUDY_GSE20271	HW_COMP_MDACC_USO_HATZIS_6FAM	MDACC Randomized FAC vs T/FAC Neoadjuvant FNA Biopsy Trial (GSE20271)	1	1	true	GSE20271	Microarray_mRNA	Chemotherapy	Tumor_tissue	178	178
+STUDY_GSE34138	SINGLETON_STUDY_GSE34138	Neoadjuvant Chemotherapy Resistance Markers in HER2-Negative Breast Cancer (GSE34138)	1	1	true	GSE34138	Microarray_mRNA	Chemotherapy	Tumor_tissue	178	178
+STUDY_GSE109710	SINGLETON_STUDY_GSE109710	TRYPHAENA Substudy: TILs and Neoadjuvant Trastuzumab/Pertuzumab Chemotherapy	1	1	true	GSE109710	Targeted_Panel	Anti-HER2_plus_Chemo	Tumor_tissue	173	173
+STUDY_GSE341672	SINGLETON_STUDY_GSE341672	MEDIOLA Window-of-Opportunity Trial (Olaparib + Durvalumab in TNBC/ER-low; surgical pCR n=54 baseline, satisfies Condition C)	1	1	true	GSE341672	RNA-seq_bulk	Immunotherapy_based	Tumor_tissue	160	54
+STUDY_GSE50948	SINGLETON_STUDY_GSE50948	transNOAH Trial: Neoadjuvant Trastuzumab + Chemotherapy in Breast Cancer	1	1	true	GSE50948	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	156	156
+STUDY_USO_02103	HW_COMP_MDACC_USO_HATZIS_6FAM	US Oncology 02-103 Trial (GSE23988 / GSE42822)	2	1	true	GSE42822;GSE23988	Microarray_mRNA	Chemotherapy	Tumor_tissue	152	152
+STUDY_GSE63471	SINGLETON_STUDY_GSE63471	REMAGUS04 Phase III Trial: Standard vs Genomic-Driven Neoadjuvant Chemotherapy	1	1	true	GSE63471	Microarray_mRNA	Chemotherapy	Tumor_tissue	142	135
+STUDY_NRI_RNASEQ	SINGLETON_STUDY_NRI_RNASEQ	Neoadjuvant Breast Cancer RNA-seq NRI Cohort (GSE192341 / GSE191127; 2 shared patients)	2	1	true	GSE192341;GSE191127	RNA-seq_bulk	Chemotherapy	Tumor_tissue	127	105
+STUDY_GSE240671	SINGLETON_STUDY_GSE240671	Stranded Bulk RNA-seq Before and After Neoadjuvant Chemotherapy (GSE240671)	1	1	true	GSE240671	RNA-seq_bulk	Chemotherapy	Tumor_tissue	122	95
+STUDY_GSE16446	SINGLETON_STUDY_GSE16446	TOP Trial: Anthracycline Resistance in ER-Negative Breast Cancer (GSE16446)	1	1	true	GSE16446	Microarray_mRNA	Chemotherapy	Tumor_tissue	120	114
+STUDY_GSE106977	SINGLETON_STUDY_GSE106977	TNBC Subtypes and pCR Rate to Neoadjuvant Chemotherapy (GSE106977)	1	1	true	GSE106977	Microarray_mRNA	Chemotherapy	Tumor_tissue	119	119
+STUDY_GSE231629	SINGLETON_STUDY_GSE231629	CIT ER-Positive HER2-Normal Neoadjuvant Breast Cancer Cohort (GSE231629; anonymized CEL headers)	1	1	true	GSE231629	Microarray_mRNA	Chemotherapy	Tumor_tissue	109	109
+STUDY_GSE22093	HW_COMP_MDACC_USO_HATZIS_6FAM	MDACC / Multi-Center Neoadjuvant FNA Biopsy Cohort (GSE22093)	1	1	true	GSE22093	Microarray_mRNA	Chemotherapy	Tumor_tissue	103	97
+STUDY_EORTC_10994	SINGLETON_STUDY_EORTC_10994	EORTC 10994 / BIG 00-01 Trial (GSE4779 FEC Arm)	1	1	true	GSE4779	Microarray_mRNA	Chemotherapy	Tumor_tissue	102	102
+STUDY_GSE114403	SINGLETON_STUDY_GSE114403	SWOG S0800 Trial: Pre- and Post-Treatment Immune Profiling (GSE114403)	1	1	true	GSE114403	Microarray_mRNA	Chemotherapy	Tumor_tissue	100	50
+STUDY_GSE76360	SINGLETON_STUDY_GSE76360	DFCI 03-311 Preoperative Trastuzumab Trial in HER2-Positive Breast Cancer	1	1	true	GSE76360	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	100	48
+STUDY_GSE21997	SINGLETON_STUDY_GSE21997	Doxorubicin vs Docetaxel Neoadjuvant Response Predictors (GSE21997)	1	1	true	GSE21997	Microarray_mRNA	Chemotherapy	Tumor_tissue	98	94
+STUDY_GSE260693	SINGLETON_STUDY_GSE260693	TNBC Subtype and Infiltrating Macrophage Signatures in Neoadjuvant Chemotherapy	1	1	true	GSE260693	RNA-seq_bulk	Chemotherapy	Tumor_tissue	73	73
+STUDY_GSE58479	SINGLETON_STUDY_GSE58479	GEICAM 2006-03 Trial: Chemotherapy-Treated Triple-Negative Breast Cancer	1	1	true	GSE58479	Other_or_Mixed	Chemotherapy	Tumor_tissue	69	68
+STUDY_GSE245132	SINGLETON_STUDY_GSE245132	HER2-Positive Non-pCR Baseline and Surgery Profiling (Tier-2)	1	0	false	GSE245132	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	64	0
+STUDY_GSE184159	SINGLETON_STUDY_GSE184159	SETUP TNBC Cohort: EPIC DNA Methylation Biomarkers of Neoadjuvant Response	1	1	true	GSE184159	Methylation	Chemotherapy	Tumor_tissue	63	32
+STUDY_GSE18728	SINGLETON_STUDY_GSE18728	Pre- and On-Treatment Breast Cancer Profiling Under Docetaxel/Capecitabine (GSE18728)	1	1	true	GSE18728	Microarray_mRNA	Chemotherapy	Tumor_tissue	61	21
+STUDY_GSE41656	SINGLETON_STUDY_GSE41656	NKI HER2-Positive Breast Tumor Cohort Treated with Neoadjuvant PTC (Paclitaxel+Trastuzumab+Carboplatin)	1	1	true	GSE41656	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	60	60
+STUDY_GSE280902	SINGLETON_STUDY_GSE280902	Neoadjuvant Chemotherapy Transcriptomic Meta-Signatures in Latina Patients (GSE280902)	1	1	true	GSE280902	RNA-seq_bulk	Chemotherapy	Tumor_tissue	58	58
+STUDY_GSE21974	SINGLETON_STUDY_GSE21974	Molecular Subtype and Sinn Pathologic Regression in EC Neoadjuvant Chemotherapy	1	1	true	GSE21974	Microarray_mRNA	Chemotherapy	Tumor_tissue	57	32
+STUDY_GSE309004	SINGLETON_STUDY_GSE309004	Molecular Determinants of Neoadjuvant Chemotherapy Resistance (GSE309004)	1	1	true	GSE309004	RNA-seq_bulk	Chemotherapy	Tumor_tissue	54	27
+STUDY_GSE37946	HW_COMP_MDACC_USO_HATZIS_6FAM	HER2-Enriched Tumor-Initiating Cell Predictor in Trastuzumab Neoadjuvant Therapy	1	1	true	GSE37946	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	50	50
+STUDY_GSE8465	SINGLETON_STUDY_GSE8465	Phase II Neoadjuvant Gemcitabine + Doxorubicin/Cisplatin (Tier-2)	1	0	false	GSE8465	Microarray_mRNA	Chemotherapy	Tumor_tissue	46	0
+STUDY_GSE207248	SINGLETON_STUDY_GSE207248	On-Treatment Transcriptional Profiling in HER2+ Inflammatory Breast Cancer (Dual-HER2-Blockade + Paclitaxel)	1	1	true	GSE207248	RNA-seq_bulk	Anti-HER2_plus_Chemo	Tumor_tissue	44	22
+STUDY_GSE182951	SINGLETON_STUDY_GSE182951	Circulating Exosomal microRNAs Predicting Neoadjuvant Response (Blood; Tier-2)	1	0	false	GSE182951	Non-coding_RNA	Chemotherapy	Blood_or_LiquidBiopsy	40	0
+STUDY_GSE52322	SINGLETON_STUDY_GSE52322	DCE-MRI and Genomic Linkages in Locally Advanced/Inflammatory Breast Cancer (Tier-2)	1	0	false	GSE52322	Microarray_mRNA	Chemotherapy	Tumor_tissue	37	0
+STUDY_GSE22513	SINGLETON_STUDY_GSE22513	Markers of Taxane Sensitivity in Neoadjuvant Breast Cancer (GSE22513)	1	1	true	GSE22513	Microarray_mRNA	Chemotherapy	Tumor_tissue	28	28
+STUDY_GSE19697	SINGLETON_STUDY_GSE19697	Basal-Like Breast Cancer Neoadjuvant Chemotherapy Response Signature (Tier-2)	1	0	false	GSE19697	Microarray_mRNA	Chemotherapy	Tumor_tissue	24	0
+STUDY_GSE279219	SINGLETON_STUDY_GSE279219	Fasting-Mimicking Diet and Tumor Glycolysis in TNBC Neoadjuvant Therapy (Tier-2)	1	0	false	GSE279219	RNA-seq_bulk	Targeted_or_Novel	Tumor_tissue	24	0
+STUDY_GSE28796	SINGLETON_STUDY_GSE28796	Dose-Dense Docetaxel Pre-Treatment Biopsies in Breast Cancer (GSE28796)	1	1	true	GSE28796	Microarray_mRNA	Chemotherapy	Tumor_tissue	24	24
+STUDY_GSE162187	SINGLETON_STUDY_GSE162187	Chemosensitive vs Chemoresistant Breast Cancer RNA-seq Cohort (GSE162187)	1	1	true	GSE162187	RNA-seq_bulk	Chemotherapy	Tumor_tissue	22	22
+STUDY_GSE70233	SINGLETON_STUDY_GSE70233	caArray harri-00137: Preoperative Trastuzumab + Vinorelbine in HER2+ Breast Cancer	1	1	true	GSE70233	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	22	22
+STUDY_GSE270967	SINGLETON_STUDY_GSE270967	LncRNA Expression Associated with Neoadjuvant Chemotherapy Resistance in Luminal B	1	1	true	GSE270967	RNA-seq_bulk	Chemotherapy	Tumor_tissue	20	20
+STUDY_GSE149283	SINGLETON_STUDY_GSE149283	Primary HER2-Positive Breast Cancers Treated with Neoadjuvant Trastuzumab (FFPE)	1	1	true	GSE149283	Microarray_mRNA	Anti-HER2_plus_Chemo	Tumor_tissue	18	18
+STUDY_GSE160568	SINGLETON_STUDY_GSE160568	Preoperative Talazoparib Monotherapy in Treatment-Naive gBRCA+ Breast Cancer	1	1	true	GSE160568	RNA-seq_bulk	Targeted_or_Novel	Tumor_tissue	18	18
+STUDY_GSE232764	SINGLETON_STUDY_GSE232764	TBCRC 039: Phase II Preoperative Ruxolitinib +/- Paclitaxel in TN-IBC (Tier-2)	1	0	false	GSE232764	RNA-seq_bulk	Targeted_or_Novel	Tumor_tissue	17	0
+STUDY_GSE260989	SINGLETON_STUDY_GSE260989	Phase I Neoadjuvant Chemotherapy + Chemokine Modulatory Regimen in TNBC (Blood_or_LiquidBiopsy)	1	1	true	GSE260989	RNA-seq_bulk	Immunotherapy_based	Blood_or_LiquidBiopsy	14	7
+STUDY_GSE67982	SINGLETON_STUDY_GSE67982	COL10A1 and TILs in ER+/HER2+ Neoadjuvant Therapy (GSE67982)	1	1	true	GSE67982	Microarray_mRNA	Chemotherapy	Tumor_tissue	11	11
+STUDY_GSE188743	SINGLETON_STUDY_GSE188743	Three-lncRNA Nodal Efficacy Signature in HER2+ Neoadjuvant Therapy (catalog_pilot_n_lt_10, n=6)	1	1	catalog_pilot_n_lt_10	GSE188743	Non-coding_RNA	Chemotherapy	Tumor_tissue	6	6
+STUDY_GSE289825	SINGLETON_STUDY_GSE289825	Single-Cell Immune Profiling During TNBC Neoadjuvant Therapy (Tier-2 non-tumor/mixed PBMC, n=2; excluded from baseline tumor count -> 0)	1	0	false	GSE289825	scRNA-seq	Chemotherapy	Mixed_Tumor_and_PBMC	2	0

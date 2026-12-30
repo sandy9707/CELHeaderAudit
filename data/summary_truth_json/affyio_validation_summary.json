@@ -1,0 +1,514 @@
+{
+  "sampling_framework": "Two-Layer Validation Design: Layer 1 Purposive Clinical/Format/Platform Sentinel Census (n=31 clusters) + Layer 2 Pre-Specified Proportional Stratified Random Probability Sample (n=30 clusters, seed=20261206 across all 10 populated strata partitioned by root_series_bin in {2_root_series, ge3_root_series} x any_renamed_cel in {0, 1} x cel_formats of the 560 remaining valid clusters)",
+  "hardware_fp_frame": {
+    "total_cel_gsms": 5718,
+    "valid_hardware_fp_gsms": 5609,
+    "anonymized_placeholder_gsms": 109,
+    "within_series_identical_fp_key_pairs": 0,
+    "hwscan_key_multiple_barcodes": {
+      "HWSCAN:CLS=5400_RWS=5400|09/22/06 11:40:54|50207270 M10": [
+        "U133A_80-FL-226-FL390-PERU40_09_22_06",
+        "U133A_80-FL-226-FL390-PERU49_09_22_06"
+      ]
+    },
+    "hwscan_key_multiple_uuids": {},
+    "dat_key_multiple_uuids": {},
+    "total_hardware_fp_clusters": 591
+  },
+  "layer1_purposive_sentinel": {
+    "clusters": 31,
+    "pairs": 44,
+    "unique_gsms": 68,
+    "divergent_clusters": 0,
+    "divergent_pairs": 0,
+    "core_clinical_conflict_clusters_total": 23,
+    "core_clinical_conflict_clusters_verified": 19,
+    "core_clinical_conflict_clusters_untested_reason": "4 sibling clusters (ARR_0027/0029/0040/0051) of verified ARR_0019/0021 under identical GSE23988<->GSE42822<->GSE25065 ESR1_mRNA substitution mechanism"
+  },
+  "layer2_stratified_random_probability_sample": {
+    "seed": 20261206,
+    "remaining_frame_clusters": 560,
+    "sampled_clusters": 30,
+    "verified_clusters": 30,
+    "verified_pairs": 45,
+    "verified_unique_gsms": 67,
+    "divergent_clusters": 0,
+    "divergent_pairs": 0,
+    "verdict_counts": {
+      "PROBE_FLOAT32_ROUNDING_IDENTICAL_v3_v4": 15,
+      "BIT_IDENTICAL_CEL": 30
+    },
+    "min_probe_pearson_r": 1.0,
+    "max_abs_mean_diff": 0.00078125,
+    "all_npixels_masks_outliers_identical": true,
+    "gsm_formats": {
+      "v3_ASCII": 42,
+      "v4_BINARY": 21,
+      "Calvin_CC": 4
+    },
+    "pair_cdfs": {
+      "HG-U133A": 35,
+      "U133_X3P": 3,
+      "HG-U133_Plus_2": 7
+    },
+    "renamed_cel_pairs": 19,
+    "series_pairs_count": 17,
+    "design_weighted_concordance_remaining_560_pct": 100.0,
+    "strata_breakdown": [
+      {
+        "stratum": "2_root_series|renamed_0|v3_ASCII;v4_BINARY",
+        "total_clusters_591": 152,
+        "layer1_purposive_done_31": 10,
+        "remaining_frame_560": 142,
+        "layer2_random_sampled_30": 7,
+        "sampling_weight_N_rem_over_n": 20.2857,
+        "sampled_cluster_ids": [
+          "ARR_0254",
+          "ARR_0367",
+          "ARR_0374",
+          "ARR_0387",
+          "ARR_0395",
+          "ARR_0405",
+          "ARR_0470"
+        ]
+      },
+      {
+        "stratum": "2_root_series|renamed_1|v3_ASCII",
+        "total_clusters_591": 140,
+        "layer1_purposive_done_31": 6,
+        "remaining_frame_560": 134,
+        "layer2_random_sampled_30": 7,
+        "sampling_weight_N_rem_over_n": 19.1429,
+        "sampled_cluster_ids": [
+          "ARR_0103",
+          "ARR_0122",
+          "ARR_0185",
+          "ARR_0189",
+          "ARR_0414",
+          "ARR_0423",
+          "ARR_0435"
+        ]
+      },
+      {
+        "stratum": "2_root_series|renamed_0|v4_BINARY",
+        "total_clusters_591": 71,
+        "layer1_purposive_done_31": 1,
+        "remaining_frame_560": 70,
+        "layer2_random_sampled_30": 4,
+        "sampling_weight_N_rem_over_n": 17.5,
+        "sampled_cluster_ids": [
+          "ARR_0496",
+          "ARR_0516",
+          "ARR_0528",
+          "ARR_0541"
+        ]
+      },
+      {
+        "stratum": "ge3_root_series|renamed_1|v3_ASCII;v4_BINARY",
+        "total_clusters_591": 58,
+        "layer1_purposive_done_31": 3,
+        "remaining_frame_560": 55,
+        "layer2_random_sampled_30": 3,
+        "sampling_weight_N_rem_over_n": 18.3333,
+        "sampled_cluster_ids": [
+          "ARR_0016",
+          "ARR_0030",
+          "ARR_0092"
+        ]
+      },
+      {
+        "stratum": "2_root_series|renamed_0|v3_ASCII",
+        "total_clusters_591": 57,
+        "layer1_purposive_done_31": 3,
+        "remaining_frame_560": 54,
+        "layer2_random_sampled_30": 3,
+        "sampling_weight_N_rem_over_n": 18.0,
+        "sampled_cluster_ids": [
+          "ARR_0270",
+          "ARR_0279",
+          "ARR_0321"
+        ]
+      },
+      {
+        "stratum": "2_root_series|renamed_0|Calvin_CC",
+        "total_clusters_591": 51,
+        "layer1_purposive_done_31": 4,
+        "remaining_frame_560": 47,
+        "layer2_random_sampled_30": 2,
+        "sampling_weight_N_rem_over_n": 23.5,
+        "sampled_cluster_ids": [
+          "ARR_0551",
+          "ARR_0560"
+        ]
+      },
+      {
+        "stratum": "2_root_series|renamed_1|v4_BINARY",
+        "total_clusters_591": 24,
+        "layer1_purposive_done_31": 2,
+        "remaining_frame_560": 22,
+        "layer2_random_sampled_30": 1,
+        "sampling_weight_N_rem_over_n": 22.0,
+        "sampled_cluster_ids": [
+          "ARR_0226"
+        ]
+      },
+      {
+        "stratum": "ge3_root_series|renamed_0|v3_ASCII;v4_BINARY",
+        "total_clusters_591": 18,
+        "layer1_purposive_done_31": 1,
+        "remaining_frame_560": 17,
+        "layer2_random_sampled_30": 1,
+        "sampling_weight_N_rem_over_n": 17.0,
+        "sampled_cluster_ids": [
+          "ARR_0080"
+        ]
+      },
+      {
+        "stratum": "ge3_root_series|renamed_0|v3_ASCII",
+        "total_clusters_591": 12,
+        "layer1_purposive_done_31": 1,
+        "remaining_frame_560": 11,
+        "layer2_random_sampled_30": 1,
+        "sampling_weight_N_rem_over_n": 11.0,
+        "sampled_cluster_ids": [
+          "ARR_0065"
+        ]
+      },
+      {
+        "stratum": "ge3_root_series|renamed_1|v3_ASCII",
+        "total_clusters_591": 8,
+        "layer1_purposive_done_31": 0,
+        "remaining_frame_560": 8,
+        "layer2_random_sampled_30": 1,
+        "sampling_weight_N_rem_over_n": 8.0,
+        "sampled_cluster_ids": [
+          "ARR_0002"
+        ]
+      }
+    ],
+    "statistical_error_bounds": {
+      "design_consistent_stratified_finite_pop_95_one_sided_max_discordant_in_560": 55,
+      "design_consistent_stratified_finite_pop_95_one_sided_upper_rate_remaining_560": 0.0982,
+      "design_consistent_combined_frame_591_95_one_sided_upper_rate_after_31_layer1_census": 0.0931,
+      "worst_case_allocation_vector_D_star": {
+        "2_root_series|renamed_0|v3_ASCII;v4_BINARY": 20,
+        "2_root_series|renamed_1|v3_ASCII": 12,
+        "2_root_series|renamed_0|v4_BINARY": 1,
+        "ge3_root_series|renamed_1|v3_ASCII;v4_BINARY": 3,
+        "2_root_series|renamed_0|v3_ASCII": 2,
+        "2_root_series|renamed_0|Calvin_CC": 12,
+        "2_root_series|renamed_1|v4_BINARY": 5,
+        "ge3_root_series|renamed_0|v3_ASCII;v4_BINARY": 0,
+        "ge3_root_series|renamed_0|v3_ASCII": 0,
+        "ge3_root_series|renamed_1|v3_ASCII": 0
+      },
+      "exact_P_zero_observed_at_D_star": 0.051762,
+      "max_P_zero_observed_at_D_star_plus_1": 0.048804,
+      "srswor_homogeneous_reference_max_discordant_in_560": 51,
+      "srswor_homogeneous_reference_upper_rate_remaining_560": 0.0911,
+      "clopper_pearson_binomial_reference_one_sided_95_upper_bound": 0.095,
+      "clopper_pearson_binomial_reference_two_sided_95_upper_bound": 0.1157,
+      "single_unit_strata_n_h_eq_1_count": 4,
+      "single_unit_strata_limitation": "Four small strata (n_h=1, N_rem_h in {8, 11, 17, 22}) contribute to the global stratified bound but lack standalone low per-stratum error bounds.",
+      "extrapolation_boundary_statement": "Exact design-consistent stratified bounds (55/560 = 9.82%; combined 55/591 = 9.31%) apply strictly to the 560 valid hardware-fingerprint clusters outside Layer 1; the 109 anonymized GSE231629 v4_BINARY placeholders lack readable DatHeader/UUID hardware identifiers and are excluded from this frame rather than extrapolated."
+    }
+  },
+  "combined_affyio_confirmed": {
+    "clusters": 67,
+    "cluster_pct_of_591": 11.34,
+    "pairs": 97,
+    "unique_gsms": 148,
+    "divergent_clusters": 0,
+    "divergent_pairs": 0,
+    "verdict_counts": {
+      "BIT_IDENTICAL_CEL": 61,
+      "PROBE_FLOAT32_ROUNDING_IDENTICAL_v3_v4": 36
+    },
+    "gsm_formats": {
+      "v3_ASCII": 84,
+      "Calvin_CC": 12,
+      "v4_BINARY": 52
+    },
+    "pair_cdfs": {
+      "HG-U133A": 73,
+      "HG-U133_Plus_2": 17,
+      "U133_X3P": 5,
+      "HuGene-1_1-st-v1": 2
+    },
+    "renamed_cel_pairs": 35,
+    "series_pairs_count": 23,
+    "series_pairs": {
+      "GSE19697__GSE71258": 3,
+      "GSE20194__GSE20271": 4,
+      "GSE20194__GSE25055": 23,
+      "GSE20194__GSE32072": 1,
+      "GSE20194__GSE37946": 1,
+      "GSE20271__GSE22093": 6,
+      "GSE20271__GSE25055": 4,
+      "GSE20271__GSE25065": 5,
+      "GSE20271__GSE32072": 2,
+      "GSE20271__GSE37946": 1,
+      "GSE22093__GSE25065": 1,
+      "GSE22093__GSE32072": 2,
+      "GSE22093__GSE37946": 1,
+      "GSE230881__GSE32646": 14,
+      "GSE23988__GSE25065": 5,
+      "GSE23988__GSE42822": 6,
+      "GSE25055__GSE32072": 2,
+      "GSE25065__GSE42822": 5,
+      "GSE32072__GSE37946": 2,
+      "GSE43816__GSE45898": 2,
+      "GSE4779__GSE6861": 5,
+      "GSE20194__GSE22093": 1,
+      "GSE22093__GSE25055": 1
+    },
+    "cluster_breakdown": "31 Layer-1 sentinel + 30 Layer-2 pre-specified stratified random sample + 1 targeted edge-21 closure (ARR_0076) + 5 targeted ARB_020 cN-flip closure (ARR_0485/0490/0511/0522/0535)",
+    "pair_breakdown": "44 Layer-1 + 45 Layer-2 + 3 edge-21 (ARR_0076) + 5 ARB_020 cN-flips",
+    "member_series_pairs_count": 23,
+    "root_series_edges_covered": 21,
+    "root_series_edges_total": 21,
+    "sole_unsampled_root_series_edge": "NONE (21/21 root-Series edges directly affyio 1.68.0 verified after targeted ARR_0076 edge-closure check)",
+    "primary_bound_note": "Pre-specified Layer 2 stratified random sample (n=30/560) remains 100% uncontaminated and yields exact design-consistent finite-population 95% one-sided upper discordance bound = 55/560 (9.82%) on the 560-cluster Layer-2 frame (55/591 = 9.31% combined valid frame; 109 anonymized GSE231629 placeholders excluded as unvalidated boundary).",
+    "graph_edge_coverage_note": "All 21/21 (100.0%) root-Series graph edges (spanning all 789 inferred pairs) carry >=1 directly affyio 1.68.0-confirmed pair; direct full-chip confirmation covers exactly 67/591 (11.34%) clusters / 97 pairs (0 divergent), while the uncontaminated Layer-2 probability sample (n=30/560) anchors the 55/560 (9.82%) upper bound."
+  },
+  "targeted_edge_closure_check_21st_root_edge": {
+    "purpose": "Direct full-chip affyio 1.68.0 verification of the sole root-Series edge (GSE20194<->GSE22093, 1 cluster: ARR_0076) not drawn in the pre-specified Layer 2 random sample. Reported strictly separately so the pre-specified Layer 2 probability sample (n=30/560) and its exact stratified bound (55/560 = 9.82%) remain 100% uncontaminated.",
+    "array_cluster_id": "ARR_0076",
+    "gsms": [
+      "GSM505545 (GSE20194, v3_ASCII)",
+      "GSM549290 (GSE22093, v3_ASCII, renamed)",
+      "GSM615307 (GSE25066/GSE25055, v4_BINARY)"
+    ],
+    "n_clusters_verified": 1,
+    "n_pairs_verified": 3,
+    "n_divergent_pairs": 0,
+    "verdict_counts": {
+      "BIT_IDENTICAL_CEL": 1,
+      "PROBE_FLOAT32_ROUNDING_IDENTICAL_v3_v4": 2
+    },
+    "max_abs_mean_diff": 0.00078125,
+    "min_probe_pearson_r": 1.0,
+    "pair_details": [
+      {
+        "pair": "GSM505545(GSE20194)<->GSM549290(GSE22093)",
+        "n_probes": 506944,
+        "max_abs_mean_diff": 0.0,
+        "probe_pearson_r": "1.0000000000",
+        "sha256_equal": true,
+        "verdict": "BIT_IDENTICAL_CEL"
+      },
+      {
+        "pair": "GSM505545(GSE20194)<->GSM615307(GSE25066/GSE25055)",
+        "n_probes": 506944,
+        "max_abs_mean_diff": 0.00078125,
+        "probe_pearson_r": "1.0000000000",
+        "sha256_equal": false,
+        "verdict": "PROBE_FLOAT32_ROUNDING_IDENTICAL_v3_v4"
+      },
+      {
+        "pair": "GSM549290(GSE22093)<->GSM615307(GSE25066/GSE25055)",
+        "n_probes": 506944,
+        "max_abs_mean_diff": 0.00078125,
+        "probe_pearson_r": "1.0000000000",
+        "sha256_equal": false,
+        "verdict": "PROBE_FLOAT32_ROUNDING_IDENTICAL_v3_v4"
+      }
+    ],
+    "stratum_membership": "ge3_root_series|renamed_1|v3_ASCII;v4_BINARY (N_rem=55, n_h=3, w_h=18.3333; NOT in the 4 n_h=1 strata; strictly excluded from Layer-2 55/560 probability bound)"
+  },
+  "targeted_arb020_conflict_check_5_osaka_cn_flips": {
+    "purpose": "Direct full-chip affyio 1.68.0 verification of all 5/5 Osaka GSE230881 (2023) <-> GSE32646 (2012) cN-flip clusters governed by ARB_020. Reported strictly separately so the pre-specified Layer 2 random sample (n=30/560, bound 55/560=9.82%) stays 100% pure.",
+    "n_clusters_verified": 5,
+    "n_pairs_verified": 5,
+    "n_divergent_pairs": 0,
+    "verdict_counts": {
+      "BIT_IDENTICAL_CEL": 5
+    },
+    "n_probes_per_chip": 1354896,
+    "max_abs_mean_diff": 0.0,
+    "min_probe_pearson_r": 1.0,
+    "all_decompressed_sha256_equal": true,
+    "clusters_verified": [
+      {
+        "cid": "ARR_0485",
+        "pt": "OU_010",
+        "gsm_2023": "GSM7246282",
+        "cN_2023": "N+",
+        "gsm_2012": "GSM809193",
+        "cN_2012": "N0",
+        "verdict": "BIT_IDENTICAL_CEL"
+      },
+      {
+        "cid": "ARR_0490",
+        "pt": "OU_015",
+        "gsm_2023": "GSM7246287",
+        "cN_2023": "N0",
+        "gsm_2012": "GSM809198",
+        "cN_2012": "N+",
+        "verdict": "BIT_IDENTICAL_CEL"
+      },
+      {
+        "cid": "ARR_0511",
+        "pt": "OU_036",
+        "gsm_2023": "GSM7246308",
+        "cN_2023": "N0",
+        "gsm_2012": "GSM809219",
+        "cN_2012": "N+",
+        "verdict": "BIT_IDENTICAL_CEL"
+      },
+      {
+        "cid": "ARR_0522",
+        "pt": "OU_047",
+        "gsm_2023": "GSM7246319",
+        "cN_2023": "N+",
+        "gsm_2012": "GSM809230",
+        "cN_2012": "N0",
+        "verdict": "BIT_IDENTICAL_CEL"
+      },
+      {
+        "cid": "ARR_0535",
+        "pt": "OU_060",
+        "gsm_2023": "GSM7246332",
+        "cN_2023": "N+",
+        "gsm_2012": "GSM809243",
+        "cN_2012": "N0",
+        "verdict": "BIT_IDENTICAL_CEL"
+      }
+    ],
+    "stratum_membership": "All 5 clusters fall in 2_root_series|renamed_0|v4_BINARY (N_rem=70, n_h=4, w_h=17.5; NOT in the 4 n_h=1 strata; strictly excluded from Layer-2 55/560 probability bound)"
+  },
+  "cross_disease_8kb_smoke_test_and_bandwidth_benchmark": {
+    "non_breast_disease": "Colorectal cancer (Affymetrix HG-U133 Plus 2.0 / GPL570; 100% renamed GSM*.CEL.gz filenames)",
+    "series_pair": [
+      "GSE14333 (n=290)",
+      "GSE17536 (n=177)"
+    ],
+    "total_cels_parsed": 467,
+    "valid_hardware_fps_extracted": 467,
+    "cross_series_hardware_duplicate_pairs_detected": 172,
+    "full_cel_total_bytes": 4157936731,
+    "range_8kb_total_bytes": 3825664,
+    "bandwidth_reduction_pct": 99.908,
+    "wall_clock_sec_4_threads": 115.85,
+    "example_matches": [
+      {
+        "fp": "04/27/04 15:20:41|CLS=8643 RWS=8643|",
+        "pair": [
+          [
+            "GSE14333",
+            "GSM358341",
+            "GSM358341.CEL.gz"
+          ],
+          [
+            "GSE17536",
+            "GSM437114",
+            "GSM437114.CEL.gz"
+          ]
+        ]
+      },
+      {
+        "fp": "04/13/04 13:36:38|CLS=8620 RWS=8620|",
+        "pair": [
+          [
+            "GSE14333",
+            "GSM358343",
+            "GSM358343.CEL.gz"
+          ],
+          [
+            "GSE17536",
+            "GSM437103",
+            "GSM437103.CEL.gz"
+          ]
+        ]
+      },
+      {
+        "fp": "06/22/04 14:23:04|CLS=8618 RWS=8618|",
+        "pair": [
+          [
+            "GSE14333",
+            "GSM358344",
+            "GSM358344.CEL.gz"
+          ],
+          [
+            "GSE17536",
+            "GSM437113",
+            "GSM437113.CEL.gz"
+          ]
+        ]
+      },
+      {
+        "fp": "07/28/04 15:38:07|CLS=8621 RWS=8621|",
+        "pair": [
+          [
+            "GSE14333",
+            "GSM358345",
+            "GSM358345.CEL.gz"
+          ],
+          [
+            "GSE17536",
+            "GSM437116",
+            "GSM437116.CEL.gz"
+          ]
+        ]
+      },
+      {
+        "fp": "05/06/04 13:06:52|CLS=8655 RWS=8655|",
+        "pair": [
+          [
+            "GSE14333",
+            "GSM358346",
+            "GSM358346.CEL.gz"
+          ],
+          [
+            "GSE17536",
+            "GSM437115",
+            "GSM437115.CEL.gz"
+          ]
+        ]
+      }
+    ],
+    "affyio_sentinel_pair_verification": {
+      "pair": "GSM358341 (GSE14333) <-> GSM437114 (GSE17536)",
+      "cdf": "HG-U133_Plus_2",
+      "n_probes": 1354896,
+      "max_abs_mean_diff": 0.0,
+      "probe_pearson_r": 1.0,
+      "decompressed_sha256_equal": true,
+      "npixels_identical": true,
+      "verdict": "BIT_IDENTICAL_CEL"
+    },
+    "full_cel_total_gib": 3.872,
+    "range_8kb_total_mib": 3.648,
+    "cross_series_hardware_duplicate_clusters_detected": 172,
+    "counting_unit_note": "172 cross-Series duplicate pairs correspond 1-to-1 to 172 unique 2-GSM clusters across GSE14333 (n=290) and GSE17536 (n=177).",
+    "no_scanner_serial_fallback_policy": "Legacy Affymetrix v3_ASCII CEL files in GSE14333/GSE17536 omit the scanner serial token after scan timestamp in DatHeader (e.g., '04/27/04 15:20:41|CLS=8643 RWS=8643|'). The modular core applies a tiered key hierarchy: Tier-A full DatHeader/UUID/HWSCAN (barcode+grid+timestamp+scanner_serial) -> Tier-B fallback (grid+second-level timestamp when scanner serial is empty, restricted to identical chip geometry/CDF and flagged as 'fallback_no_scanner_serial' for downstream affyio spot-verification).",
+    "affyio_random_10_pairs_verification": {
+      "seed": 20261207,
+      "frame_non_sentinel_clusters": 171,
+      "n_random_pairs_verified": 10,
+      "divergent": 0,
+      "verdict_counts": {
+        "BIT_IDENTICAL_CEL": 10
+      },
+      "n_probes": 1354896,
+      "max_abs_mean_diff": 0.0,
+      "min_probe_pearson_r": 1.0,
+      "all_npixels_and_sha256_equal": true,
+      "finite_pop_hypergeom_95_1sided_max_discordant_in_171": 43,
+      "finite_pop_hypergeom_95_1sided_upper_rate_pct": 25.15,
+      "verified_pairs": [
+        "GSM358352<->GSM437110",
+        "GSM358350<->GSM437107",
+        "GSM358420<->GSM437151",
+        "GSM358525<->GSM437209",
+        "GSM358609<->GSM437268",
+        "GSM358356<->GSM437101",
+        "GSM358365<->GSM437100",
+        "GSM358404<->GSM437125",
+        "GSM358358<->GSM437106",
+        "GSM358396<->GSM437139"
+      ],
+      "total_crc_pairs_directly_affyio_confirmed_incl_sentinel": 11
+    }
+  }
+}
